@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche de révision Maths S1 (R1.03)</title>
+<style>
+:root{--ink:#1b1b1f}
+*{box-sizing:border-box}
+body{font-family:Verdana,Arial,sans-serif;font-size:18px;line-height:1.75;margin:0;background:#f4f6fb;color:var(--ink)}
+.wrap{max-width:1080px;margin:auto;padding:14px 16px 80px}
+nav{position:sticky;top:0;background:#1d1f2b;z-index:50;padding:8px 10px;display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:6px 11px;border-radius:9px;font-size:15px;font-weight:bold}
+nav a.n1{background:#0f8b8d}nav a.n2{background:#7b3fe4}nav a.n3{background:#e0720b}nav a.n4{background:#d62839}nav a.n5{background:#2563eb}nav a.n6{background:#555}
+h1{font-size:34px;margin:18px 0 6px}
+h2.chap{color:#fff;padding:16px 20px;border-radius:16px;font-size:28px;margin:46px 0 10px}
+.c1{background:#0f8b8d}.c2{background:#7b3fe4}.c3{background:#e0720b}.c4{background:linear-gradient(90deg,#d62839,#e0720b,#c9a400,#1a9e4b,#0f8b8d,#2563eb,#a21caf)}.c5{background:#2563eb}.c6{background:#555}
+h3{font-size:23px;margin:34px 0 8px;padding:6px 14px;border-left:10px solid #333;background:#fff;border-radius:0 10px 10px 0}
+h4{font-size:19px;margin:20px 0 4px}
+.box{border-left:9px solid;border-radius:10px;padding:8px 18px 10px;margin:14px 0;background:#fff}
+.box>.t{font-weight:bold;font-size:13px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:2px}
+.prop{border-color:#1f6feb;background:#e8f1ff}.prop>.t{color:#1f6feb}
+.meth{border-color:#1a9e4b;background:#e6f8ed}.meth>.t{color:#137a39}
+.trap{border-color:#d62839;background:#ffebea}.trap>.t{color:#d62839}
+.given{border-color:#e0a800;background:#fff6cf}.given>.t{color:#9a7400}
+.ex{border-color:#7b3fe4;background:#f0e9ff}.ex>.t{color:#7b3fe4}
+.b{display:inline-block;font-size:12px;font-weight:bold;padding:1px 9px;border-radius:20px;vertical-align:middle;margin-left:4px;letter-spacing:.4px}
+.b.g{background:#e0a800;color:#000}.b.k{background:#d62839;color:#fff}.b.z{background:#555;color:#fff}
+table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0;font-size:17px}
+th,td{border:2px solid #c9cfe2;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#1d1f2b;color:#fff}
+td.c,th.c{text-align:center}
+.f{font-family:"Cambria Math","Times New Roman",serif;font-size:1.12em;background:#fff;border:1.5px dashed #8a8fa6;padding:0 8px;border-radius:7px;white-space:nowrap}
+.fr{display:inline-block;vertical-align:middle;text-align:center;margin:0 3px;font-family:"Cambria Math","Times New Roman",serif}
+.fr>span{display:block;padding:0 4px;line-height:1.25}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+ol.steps{list-style:none;counter-reset:s;padding-left:0;margin:6px 0}
+ol.steps>li{counter-increment:s;position:relative;padding:3px 0 3px 46px;margin:4px 0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:3px;width:32px;height:32px;border-radius:50%;background:#1a9e4b;color:#fff;font-weight:bold;text-align:center;line-height:32px}
+ul{margin:4px 0;padding-left:24px}li{margin:3px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:800px){.grid2,.grid3{grid-template-columns:1fr}}
+svg{max-width:100%;height:auto;background:#fff;border:2px solid #c9cfe2;border-radius:12px;display:block;margin:10px auto}
+svg text{font-family:Verdana,Arial,sans-serif;font-size:12px}
+pre{background:#fff;border:2px solid #c9cfe2;border-radius:10px;padding:10px 14px;font-size:16px;line-height:1.4;overflow:auto}
+.tag{display:inline-block;color:#fff;font-weight:bold;padding:2px 12px;border-radius:8px;font-size:15px;margin-right:6px}
+.t-dom{background:#2563eb}.t-par{background:#7b3fe4}.t-lim{background:#d62839}.t-con{background:#e0720b}.t-der{background:#1a9e4b}.t-var{background:#0f8b8d}.t-ln{background:#c026d3}
+.sec-dom{border-color:#2563eb}.sec-par{border-color:#7b3fe4}.sec-lim{border-color:#d62839}.sec-con{border-color:#e0720b}.sec-der{border-color:#1a9e4b}.sec-var{border-color:#0f8b8d}.sec-ln{border-color:#c026d3}
+.pos{color:#137a39;font-weight:bold}.neg{color:#d62839;font-weight:bold}
+.bar{height:34px;border-radius:8px;color:#fff;font-weight:bold;padding:2px 12px;margin:6px 0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flow .nd{background:#fff;border:3px solid #333;border-radius:12px;padding:6px 12px;font-weight:bold}
+.flow .ar{font-size:26px;font-weight:bold}
+.legend span{margin-right:8px}
+@media print{nav{display:none}body{font-size:14px}}
+</style>
+</head>
+<body>
+<nav>
+<a class="n1" href="#ch1">1 Trigo</a>
+<a class="n2" href="#ch2">2 Vecteurs</a>
+<a class="n3" href="#ch3">3 Polynômes</a>
+<a class="n4" href="#ch4">4 Fonctions</a>
+<a class="n5" href="#ch5">5 Réciproques</a>
+<a class="n6" href="#pieges">Erreurs du poly</a>
+</nav>
+<div class="wrap">
+
+<h1>Fiche de révision – Maths S1 (R1.03)</h1>
+<p>Chapitres 1 à 4 (périmètre du DS1) + chapitre 5 en bonus. Chaque exercice-type : <b>je regarde quoi → j'applique quelle propriété</b>.</p>
+
+<div class="legend">
+<span class="b g">DONNÉ AU DS</span> = écrit dans le formulaire du DS1.
+<span class="b k">À SAVOIR PAR CŒUR</span> = pas donné.
+<span class="b z">BONUS</span> = utile, pas dans le poly.
+</div>
+
+<div class="box prop"><div class="t">Code des cadres</div>
+<span style="color:#1f6feb"><b>Bleu</b></span> = propriété &nbsp;|&nbsp;
+<span style="color:#137a39"><b>Vert</b></span> = méthode en étapes &nbsp;|&nbsp;
+<span style="color:#d62839"><b>Rouge</b></span> = piège &nbsp;|&nbsp;
+<span style="color:#9a7400"><b>Jaune</b></span> = donné au DS &nbsp;|&nbsp;
+<span style="color:#7b3fe4"><b>Violet</b></span> = exemple
+</div>
+
+<h3 style="border-color:#e0a800">Ce qui est donné au DS1 / ce qui ne l'est pas</h3>
+<div class="grid2">
+<div class="box given"><div class="t">Donné au DS1 (formulaire)</div>
+<ul>
+<li>Triangle rectangle : cos, sin, tan = quotients de côtés</li>
+<li><span class="f">sin²x + cos²x = 1</span> ; <span class="f">tan x = sin x / cos x</span> (x ≠ π/2 + kπ)</li>
+<li>Tableau des valeurs remarquables (0, π/6, π/4, π/3, π/2, π) pour sin, cos, tan</li>
+<li>Duplication : sin 2a ; cos 2a (les 3 formes)</li>
+<li>Addition/soustraction : sin(a±b), cos(a±b) <b>(pas tan)</b></li>
+<li>Chasles ; Al-Kashi</li>
+<li>Produit scalaire (3 écritures) ; produit vectoriel : seulement le nom « règle du gamma »</li>
+<li>Projeté sur une droite (vecteur unitaire) et sur un plan (normal unitaire)</li>
+<li>Identités remarquables</li>
+<li>Second degré : Δ, racines, factorisation, signe, racine double, racines complexes</li>
+</ul></div>
+<div class="box trap"><div class="t">PAS donné : à savoir par cœur</div>
+<ul>
+<li>Angles associés (cos(π−x)…), valeurs de sin/cos pour angles &gt; π/2</li>
+<li>Norme, angle (arccos), colinéarité, orthogonalité, formule du produit vectoriel en composantes, aire</li>
+<li>Vecteur directeur / normal d'une droite / d'un plan</li>
+<li>tan(a±b), linéarisation, somme → produit</li>
+<li>Division euclidienne, théorème « racine ⇔ divisible », irréductibles, bicarrée</li>
+<li>Domaines, parité, périodicité, limites usuelles, croissances comparées</li>
+<li>Continuité, dérivabilité, tableau des dérivées, règles de dérivation, tangente</li>
+<li>Propriétés de ln et exp, TVI</li>
+</ul></div>
+</div>
+
+<h3 style="border-color:#333">Index : « je vois… → je vais voir… »</h3>
+<table>
+<tr><th>Je vois dans l'énoncé</th><th>Je vais au paragraphe</th></tr>
+<tr><td>Résoudre sin / cos / tan (…) = nombre</td><td><a href="#m-eqtrig">1.4 – M1</a></td></tr>
+<tr><td>cos x et cos 2x (ou sin x et sin 2x) dans la même équation</td><td><a href="#m-eqtrig">1.4 – M3</a></td></tr>
+<tr><td>Somme de sin ou de cos → produit</td><td><a href="#m-somme">1.4 – M5/M7</a></td></tr>
+<tr><td>Valeur exacte de cos(π/12)…</td><td><a href="#m-exact">1.4 – M8</a></td></tr>
+<tr><td>Côté / angle d'un triangle</td><td><a href="#m-tri">1.5</a></td></tr>
+<tr><td>Montrer que 3 points sont alignés, que des droites sont parallèles</td><td><a href="#m-chasles">2.1</a></td></tr>
+<tr><td>Norme, vecteur unitaire, angle, orthogonal</td><td><a href="#m-ps">2.3</a></td></tr>
+<tr><td>Vecteur orthogonal à deux vecteurs, aire d'un parallélogramme</td><td><a href="#m-pv">2.4</a></td></tr>
+<tr><td>Projeté sur une droite / sur un plan</td><td><a href="#m-proj">2.5</a></td></tr>
+<tr><td>Plan, normal, équation cartésienne, plans perpendiculaires</td><td><a href="#m-plan">2.6</a></td></tr>
+<tr><td>ax²+bx+c = 0 ou ≥ 0</td><td><a href="#m-deg2">3.1</a></td></tr>
+<tr><td>Division euclidienne, factoriser un polynôme, irréductible</td><td><a href="#m-div">3.3 / 3.4</a></td></tr>
+<tr><td>x⁴ + … x² + … (bicarrée)</td><td><a href="#m-bicar">3.5</a></td></tr>
+<tr><td>Domaine de définition</td><td><a href="#m-dom">4.1</a></td></tr>
+<tr><td>Parité, période, « domaine d'étude », « transformation géométrique »</td><td><a href="#m-par">4.2</a></td></tr>
+<tr><td>Limite</td><td><a href="#m-lim">4.3</a></td></tr>
+<tr><td>Continuité / dérivabilité en un point</td><td><a href="#m-con">4.4</a></td></tr>
+<tr><td>Dérivée, tangente, variations, extremum</td><td><a href="#m-der">4.5 / 4.6</a></td></tr>
+<tr><td>ln, exp : équations, propriétés</td><td><a href="#m-ln">4.7</a></td></tr>
+<tr><td>Étude complète, nombre de solutions, TVI</td><td><a href="#m-etude">4.8 / 4.9</a></td></tr>
+<tr><td>Volume / aire maximal(e)</td><td><a href="#m-opt">4.10</a></td></tr>
+</table>
+
+<!-- ======================= CHAPITRE 1 ======================= -->
+<h2 class="chap c1" id="ch1">Chapitre 1 – Géométrie et trigonométrie</h2>
+
+<h3 style="border-color:#0f8b8d">1.1 Cercle trigonométrique</h3>
+<svg viewBox="0 0 300 300" width="420" role="img" aria-label="Cercle trigonométrique">
+<circle cx="150" cy="150" r="110" fill="#e9f7f7" stroke="#0f8b8d" stroke-width="3"/>
+<line x1="10" y1="150" x2="290" y2="150" stroke="#333" stroke-width="1.5"/>
+<line x1="150" y1="10" x2="150" y2="290" stroke="#333" stroke-width="1.5"/>
+<line x1="150" y1="150" x2="205" y2="54.7" stroke="#d62839" stroke-width="3"/>
+<line x1="150" y1="150" x2="205" y2="150" stroke="#2563eb" stroke-width="5"/>
+<line x1="205" y1="150" x2="205" y2="54.7" stroke="#1a9e4b" stroke-width="5"/>
+<circle cx="205" cy="54.7" r="5" fill="#d62839"/>
+<text x="168" y="168" fill="#2563eb" font-weight="bold">cos θ</text>
+<text x="210" y="105" fill="#1a9e4b" font-weight="bold">sin θ</text>
+<text x="212" y="50" fill="#d62839" font-weight="bold">M</text>
+<g fill="#0f8b8d" text-anchor="middle" font-weight="bold">
+<circle cx="260" cy="150" r="3"/><circle cx="245.3" cy="95" r="3"/><circle cx="227.8" cy="72.2" r="3"/><circle cx="150" cy="40" r="3"/><circle cx="95" cy="54.7" r="3"/><circle cx="72.2" cy="72.2" r="3"/><circle cx="54.7" cy="95" r="3"/><circle cx="40" cy="150" r="3"/><circle cx="54.7" cy="205" r="3"/><circle cx="72.2" cy="227.8" r="3"/><circle cx="95" cy="245.3" r="3"/><circle cx="150" cy="260" r="3"/><circle cx="205" cy="245.3" r="3"/><circle cx="227.8" cy="227.8" r="3"/><circle cx="245.3" cy="205" r="3"/>
+<text x="282" y="154">0</text><text x="262" y="88">π/6</text><text x="243" y="58">π/4</text><text x="216" y="36">π/3</text><text x="150" y="22">π/2</text><text x="86" y="36">2π/3</text><text x="57" y="58">3π/4</text><text x="38" y="88">5π/6</text><text x="20" y="154">π</text><text x="36" y="222">7π/6</text><text x="57" y="248">5π/4</text><text x="86" y="270">4π/3</text><text x="150" y="288">3π/2</text><text x="216" y="270">5π/3</text><text x="243" y="248">7π/4</text><text x="262" y="222">11π/6</text>
+</g>
+</svg>
+
+<div class="box prop"><div class="t">Définitions <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>M = point du cercle (centre O, rayon 1) correspondant à l'angle x.</li>
+<li><b>cos x = abscisse de M</b> (axe horizontal).</li>
+<li><b>sin x = ordonnée de M</b> (axe vertical).</li>
+<li><span class="f">tan x = sin x / cos x</span>, défini seulement si cos x ≠ 0, donc x ≠ π/2 + kπ.</li>
+<li><span class="f">−1 ≤ cos x ≤ 1</span> ; <span class="f">−1 ≤ sin x ≤ 1</span> ; <span class="f">cos²x + sin²x = 1</span> <span class="b g">DONNÉ</span></li>
+<li>Sens positif = sens inverse des aiguilles d'une montre. Un tour = 2π = 360°.</li>
+<li>Mesure principale ∈ ]−π ; π].</li>
+<li>Conversion : <span class="f">radians = degrés × π/180</span> ; <span class="f">degrés = radians × 180/π</span>.</li>
+</ul></div>
+
+<div class="box given"><div class="t">Valeurs remarquables <span class="b g">DONNÉ AU DS</span></div>
+<table>
+<tr><th class="c">x (rad)</th><th class="c">0</th><th class="c">π/6</th><th class="c">π/4</th><th class="c">π/3</th><th class="c">π/2</th><th class="c">π</th></tr>
+<tr><th class="c">x (deg)</th><td class="c">0°</td><td class="c">30°</td><td class="c">45°</td><td class="c">60°</td><td class="c">90°</td><td class="c">180°</td></tr>
+<tr><th class="c">sin</th><td class="c">0</td><td class="c">1/2</td><td class="c">√2/2</td><td class="c">√3/2</td><td class="c">1</td><td class="c">0</td></tr>
+<tr><th class="c">cos</th><td class="c">1</td><td class="c">√3/2</td><td class="c">√2/2</td><td class="c">1/2</td><td class="c">0</td><td class="c">−1</td></tr>
+<tr><th class="c">tan</th><td class="c">0</td><td class="c">√3/3 = 1/√3</td><td class="c">1</td><td class="c">√3</td><td class="c">pas défini</td><td class="c">0</td></tr>
+</table>
+<p>Astuce : sin monte 0 → 1/2 → √2/2 → √3/2 → 1 ; cos fait l'inverse.</p></div>
+
+<div class="box prop"><div class="t">Angles associés <span class="b k">À SAVOIR PAR CŒUR</span> (pas donné)</div>
+<table>
+<tr><th>Angle</th><th>cos</th><th>sin</th></tr>
+<tr><td>−x</td><td>cos x</td><td>−sin x</td></tr>
+<tr><td>π − x</td><td>−cos x</td><td>sin x</td></tr>
+<tr><td>π + x</td><td>−cos x</td><td>−sin x</td></tr>
+<tr><td>π/2 − x</td><td>sin x</td><td>cos x</td></tr>
+<tr><td>π/2 + x</td><td>−sin x</td><td>cos x</td></tr>
+<tr><td>x + 2kπ</td><td>cos x</td><td>sin x</td></tr>
+</table>
+<p>tan(−x) = −tan x ; tan(x + π) = tan x (tan est π-périodique, impaire).</p>
+<p><b>Méthode si j'oublie</b> : je dessine le cercle, je place x (petit angle dans le 1er quadrant), je place l'angle demandé, je regarde le signe de l'abscisse (cos) et de l'ordonnée (sin).</p></div>
+
+<h3 style="border-color:#0f8b8d">1.2 Formulaire de trigonométrie complet</h3>
+<div class="box given"><div class="t">Addition / soustraction <span class="b g">DONNÉ AU DS</span></div>
+<p><span class="f">sin(a+b) = sin a cos b + sin b cos a</span></p>
+<p><span class="f">sin(a−b) = sin a cos b − sin b cos a</span></p>
+<p><span class="f">cos(a+b) = cos a cos b − sin a sin b</span></p>
+<p><span class="f">cos(a−b) = cos a cos b + sin a sin b</span></p>
+<p>Moyen mnémotechnique : cos → les signes s'inversent (cos(a+b) a un « − »). sin → les signes restent.</p></div>
+<div class="box prop"><div class="t">Tangente <span class="b k">À SAVOIR PAR CŒUR</span> (pas donné)</div>
+<p><span class="f">tan(a+b) = (tan a + tan b) / (1 − tan a tan b)</span></p>
+<p><span class="f">tan(a−b) = (tan a − tan b) / (1 + tan a tan b)</span></p></div>
+<div class="box given"><div class="t">Duplication <span class="b g">DONNÉ AU DS</span></div>
+<p><span class="f">sin 2a = 2 sin a cos a</span></p>
+<p><span class="f">cos 2a = cos²a − sin²a = 2cos²a − 1 = 1 − 2sin²a</span></p></div>
+<div class="box prop"><div class="t">Autres formules <span class="b k">À SAVOIR PAR CŒUR</span> (pas données)</div>
+<p><b>Tangente double</b> : <span class="f">tan 2a = 2 tan a / (1 − tan²a)</span></p>
+<p><b>Linéarisation</b> (carré → angle double) : <span class="f">cos²a = (1 + cos 2a)/2</span> ; <span class="f">sin²a = (1 − cos 2a)/2</span> (se retrouve avec cos 2a = 2cos²a − 1 ou 1 − 2sin²a).</p>
+<p><b>Produit → somme</b> (à retrouver avec les formules d'addition) :</p>
+<ul>
+<li><span class="f">cos a cos b = ½[cos(a−b) + cos(a+b)]</span></li>
+<li><span class="f">sin a sin b = ½[cos(a−b) − cos(a+b)]</span></li>
+<li><span class="f">sin a cos b = ½[sin(a+b) + sin(a−b)]</span></li>
+<li><span class="f">cos a sin b = ½[sin(a+b) − sin(a−b)]</span></li>
+</ul>
+<p><b>Somme → produit</b> :</p>
+<ul>
+<li><span class="f">cos p + cos q = 2 cos((p+q)/2) cos((p−q)/2)</span></li>
+<li><span class="f">cos p − cos q = −2 sin((p+q)/2) sin((p−q)/2)</span></li>
+<li><span class="f">sin p + sin q = 2 sin((p+q)/2) cos((p−q)/2)</span></li>
+<li><span class="f">sin p − sin q = 2 sin((p−q)/2) cos((p+q)/2)</span></li>
+</ul>
+<p><b>Angle moitié</b> : t = tan(a/2) donne <span class="f">cos a = (1−t²)/(1+t²)</span> ; <span class="f">sin a = 2t/(1+t²)</span> ; <span class="f">tan a = 2t/(1−t²)</span>.</p>
+<p>Aussi : <span class="f">sin 2a = 2tan a/(1+tan²a)</span> ; <span class="f">cos 2a = (1−tan²a)/(1+tan²a)</span> ; <span class="f">1 + tan²x = 1/cos²x</span>.</p></div>
+
+<h3 style="border-color:#0f8b8d" id="m-eqtrig">1.3 Équations trigonométriques</h3>
+<div class="box prop"><div class="t">Équivalences <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<table>
+<tr><th>Équation</th><th>Solutions (k ∈ ℤ)</th></tr>
+<tr><td><span class="f">cos U = cos V</span></td><td><span class="f">U = V + 2kπ</span> <b>ou</b> <span class="f">U = −V + 2kπ</span></td></tr>
+<tr><td><span class="f">sin U = sin V</span></td><td><span class="f">U = V + 2kπ</span> <b>ou</b> <span class="f">U = π − V + 2kπ</span></td></tr>
+<tr><td><span class="f">tan U = tan V</span></td><td><span class="f">U = V + kπ</span> (une seule famille)</td></tr>
+</table>
+<p>Cas simples :</p>
+<table>
+<tr><td>cos x = 1 → x = 2kπ</td><td>cos x = −1 → x = π + 2kπ</td><td>cos x = 0 → x = π/2 + kπ</td></tr>
+<tr><td>sin x = 0 → x = kπ</td><td>sin x = 1 → x = π/2 + 2kπ</td><td>sin x = −1 → x = −π/2 + 2kπ</td></tr>
+</table>
+<p>Avec arc-fonctions (ch. 5) : <span class="f">sin x = a ⇔ x = arcsin a + 2kπ ou x = π − arcsin a + 2kπ</span> ; <span class="f">cos x = a ⇔ x = ± arccos a + 2kπ</span> ; <span class="f">tan x = a ⇔ x = arctan a + kπ</span> (a ∈ [−1,1] pour sin et cos).</p></div>
+
+<div class="box meth"><div class="t">M1 – Résoudre sin(…) = nombre, cos(…) = nombre, tan(…) = nombre</div>
+<ol class="steps">
+<li>J'<b>isole</b> sin(…) ou cos(…) ou tan(…) seul d'un côté (je passe les constantes de l'autre côté).</li>
+<li>Je regarde la valeur de l'autre côté. Je la <b>cherche dans le tableau</b> des valeurs remarquables. Si elle est négative, j'utilise une propriété des angles associés : sin(−x) = −sin x, cos(π−x) = −cos x…</li>
+<li>J'<b>écris la valeur comme sin(V) ou cos(V)</b> avec V un angle connu. Exemple : −√3/2 = sin(−π/3).</li>
+<li>J'applique l'équivalence du tableau (cos : 2 familles ± ; sin : V et π−V ; tan : 1 famille).</li>
+<li>Je <b>résous pour x</b> : je passe les constantes, puis je divise <b>tout</b> par le coefficient de x, <b>y compris 2kπ</b> (ou kπ).</li>
+<li>Je <b>vérifie</b> avec une valeur de k (k = 0).</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>cos(2x − π/3) = 1/2.</p>
+<p>1/2 = cos(π/3) donc cos(2x − π/3) = cos(π/3).</p>
+<p>Famille 1 : 2x − π/3 = π/3 + 2kπ ⇒ 2x = 2π/3 + 2kπ ⇒ <b>x = π/3 + kπ</b>.</p>
+<p>Famille 2 : 2x − π/3 = −π/3 + 2kπ ⇒ 2x = 2kπ ⇒ <b>x = kπ</b>.</p>
+<p>Vérif : x = 0 → cos(−π/3) = 1/2 ✓.</p>
+<p>Autre : tan x = −1 = tan(−π/4) ⇒ x = −π/4 + kπ.</p></div>
+
+<div class="box meth"><div class="t">M2 – Équation avec cos²x ou sin²x</div>
+<ol class="steps">
+<li>Je prends la <b>racine carrée des deux côtés</b> : cos²x = 1/2 ⇒ cos x = √2/2 <b>ou</b> cos x = −√2/2 (deux cas).</li>
+<li>Je résous chaque cas avec M1.</li>
+<li>Je regroupe si possible : ici x = π/4 + kπ/2 (4 angles par tour : π/4, 3π/4, 5π/4, 7π/4).</li>
+</ol>
+<p>Variante : cos²x = (1 + cos 2x)/2 pour se ramener à un angle double.</p></div>
+
+<div class="box meth"><div class="t">M3 – Deux angles différents (x et 2x) dans la même équation</div>
+<ol class="steps">
+<li>Je repère un angle double : cos 2x ou sin 2x.</li>
+<li>Je le remplace pour n'avoir <b>que l'angle x</b> :
+<br>cos 2x = 2cos²x − 1 (si le reste contient cos x) ou 1 − 2sin²x (si le reste contient sin x) ; sin 2x = 2 sin x cos x.</li>
+<li>Je pose <b>X = cos x</b> (ou X = sin x). J'obtiens une équation de degré 2 en X.</li>
+<li>Je résous en X avec Δ (§3.1).</li>
+<li>Je <b>rejette</b> toute valeur de X hors de [−1 ; 1].</li>
+<li>Je résous cos x = X₁ puis cos x = X₂ avec M1.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>cos 2x − 3cos x + 2 = 0 ⇒ (2cos²x − 1) − 3cos x + 2 = 0 ⇒ 2cos²x − 3cos x + 1 = 0.</p>
+<p>X = cos x : 2X² − 3X + 1 = 0, Δ = 9 − 8 = 1, X = (3 ± 1)/4 ⇒ X = 1 ou X = 1/2.</p>
+<p>cos x = 1 ⇒ x = 2kπ. cos x = 1/2 = cos(π/3) ⇒ x = ±π/3 + 2kπ.</p></div>
+
+<div class="box meth"><div class="t">M4 – sin et cos mélangés</div>
+<ul>
+<li>sin A = cos B : je remplace cos B par sin(π/2 − B), puis M1.</li>
+<li>sin x cos x : je remplace par ½ sin 2x.</li>
+<li>Produit égal à zéro : je mets tout à gauche, je factorise, puis « un produit est nul ⇔ un des facteurs est nul ».</li>
+</ul></div>
+
+<h3 style="border-color:#0f8b8d" id="m-somme">1.4 Démonstrations et transformations</h3>
+<div class="box meth"><div class="t">M5 – Somme de sin ou cos → produit (factoriser pour résoudre)</div>
+<ol class="steps">
+<li>Je repère les termes à <b>angles extrêmes</b> : pour sin 2x + sin 4x + sin 6x, je groupe sin 2x + sin 6x.</li>
+<li>J'applique la formule : sin p + sin q avec p = 6x, q = 2x : (p+q)/2 = 4x ; (p−q)/2 = 2x.</li>
+<li>Je trouve <b>2 sin 4x cos 2x</b>, qui fait apparaître le même facteur que le terme du milieu sin 4x.</li>
+<li>Je factorise : f(x) = sin 4x (2cos 2x + 1).</li>
+<li>Produit nul : sin 4x = 0 ⇒ 4x = kπ ⇒ x = kπ/4. Ou cos 2x = −1/2 = cos(2π/3) ⇒ 2x = ±2π/3 + 2kπ ⇒ x = ±π/3 + kπ.</li>
+</ol>
+<p>Si la formule somme → produit n'est pas donnée : je la retrouve avec sin(a+b) + sin(a−b) = 2 sin a cos b, en posant a = (p+q)/2 et b = (p−q)/2.</p></div>
+
+<div class="box meth"><div class="t">M6 – Démontrer une formule de produit → somme</div>
+<ol class="steps">
+<li>J'écris les deux formules d'addition qui contiennent les mêmes termes (même couple sin/cos).</li>
+<li>Pour cos a cos b : j'écris cos(a−b) = cos a cos b + sin a sin b et cos(a+b) = cos a cos b − sin a sin b. Je <b>additionne</b> : les sin a sin b s'annulent ⇒ 2 cos a cos b ⇒ cos a cos b = ½[cos(a−b)+cos(a+b)].</li>
+<li>Pour sin a sin b : je <b>soustrais</b> cos(a−b) − cos(a+b) = 2 sin a sin b.</li>
+<li>Pour sin a cos b : j'<b>additionne</b> sin(a+b) + sin(a−b) = 2 sin a cos b.</li>
+<li>Pour cos a sin b : je <b>soustrais</b> sin(a+b) − sin(a−b) = 2 cos a sin b.</li>
+</ol></div>
+<div class="box meth"><div class="t">M7 – Transformer cos x + cos y en produit</div>
+<ol class="steps">
+<li>Je pose a = (x+y)/2 et b = (x−y)/2. Donc a + b = x et a − b = y.</li>
+<li>cos x + cos y = cos(a+b) + cos(a−b) = 2 cos a cos b.</li>
+<li>Résultat : <b>cos x + cos y = 2 cos((x+y)/2) cos((x−y)/2)</b>.</li>
+</ol></div>
+
+<div class="box meth" id="m-exact"><div class="t">M8 – Valeur exacte d'un angle non remarquable (π/12…)</div>
+<ol class="steps">
+<li>J'écris l'angle comme <b>différence ou somme</b> de deux angles du tableau : π/12 = π/4 − π/6 (ou π/3 − π/4).</li>
+<li>J'applique l'addition : cos(π/4 − π/6) = cos π/4 cos π/6 + sin π/4 sin π/6.</li>
+<li>Je remplace par le tableau : (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4.</li>
+</ol>
+<p>Deuxième méthode (duplication) : cos(π/6) = 2cos²(π/12) − 1 ⇒ cos²(π/12) = (2+√3)/4 ⇒ cos(π/12) = √(2+√3)/2 (positif car π/12 ∈ [0, π/2]). Les deux écritures sont égales : on le vérifie en élevant (√6+√2)/4 au carré.</p>
+<p>sin(π/12) = (√6 − √2)/4.</p></div>
+
+<div class="box meth"><div class="t">M9 – Signe d'un produit : tableau de signes (exemple avec dérivée trigo)</div>
+<p>f(x) = cos x + ½ cos 2x sur [0 ; 2π]. f'(x) = −sin x − sin 2x = −sin x − 2 sin x cos x = <b>−sin x (1 + 2cos x)</b>.</p>
+<ol class="steps">
+<li>Je factorise f'(x) en produit de facteurs dont je connais le signe.</li>
+<li>Pour chaque facteur je cherche où il vaut 0 : −sin x = 0 en 0, π, 2π ; 1 + 2cos x = 0 ⇔ cos x = −1/2 en 2π/3 et 4π/3.</li>
+<li>Je fais le tableau (une ligne par facteur, une ligne produit : règle des signes).</li>
+</ol>
+<table>
+<tr><th class="c">x</th><th class="c">0</th><th class="c">2π/3</th><th class="c">π</th><th class="c">4π/3</th><th class="c">2π</th></tr>
+<tr><td class="c">−sin x</td><td class="c">0</td><td class="c neg">−</td><td class="c">−</td><td class="c">0 / +</td><td class="c pos">+</td></tr>
+</table>
+<p>Lecture simplifiée du produit (sur chaque intervalle) :</p>
+<table>
+<tr><th>Intervalle</th><th class="c">]0 ; 2π/3[</th><th class="c">]2π/3 ; π[</th><th class="c">]π ; 4π/3[</th><th class="c">]4π/3 ; 2π[</th></tr>
+<tr><td>−sin x</td><td class="c neg">−</td><td class="c neg">−</td><td class="c pos">+</td><td class="c pos">+</td></tr>
+<tr><td>1 + 2cos x</td><td class="c pos">+</td><td class="c neg">−</td><td class="c neg">−</td><td class="c pos">+</td></tr>
+<tr><td><b>f'(x)</b></td><td class="c neg">−</td><td class="c pos">+</td><td class="c neg">−</td><td class="c pos">+</td></tr>
+<tr><td><b>f</b></td><td class="c">↘ (de 3/2 à −3/4)</td><td class="c">↗ (à −1/2)</td><td class="c">↘ (à −3/4)</td><td class="c">↗ (à 3/2)</td></tr>
+</table>
+<p>Valeurs : f(0) = 3/2 ; f(2π/3) = −1/2 + ½·(−1/2) = −3/4 ; f(π) = −1 + 1/2 = −1/2 ; f(4π/3) = −3/4 ; f(2π) = 3/2.</p></div>
+
+<h3 style="border-color:#0f8b8d" id="m-tri">1.5 Triangles et formules de géométrie</h3>
+<svg viewBox="0 0 320 170" width="460" role="img" aria-label="Triangle Al-Kashi">
+<polygon points="40,140 280,140 190,30" fill="#e9f7f7" stroke="#0f8b8d" stroke-width="3"/>
+<text x="26" y="156" font-weight="bold">B</text><text x="284" y="156" font-weight="bold">C</text><text x="186" y="22" font-weight="bold">A</text>
+<text x="150" y="160" fill="#d62839" font-weight="bold">a = BC</text>
+<text x="232" y="80" fill="#2563eb" font-weight="bold">b = AC</text>
+<text x="85" y="76" fill="#1a9e4b" font-weight="bold">c = AB</text>
+<path d="M 178 52 A 24 24 0 0 0 204 50" fill="none" stroke="#e0720b" stroke-width="3"/>
+<text x="180" y="72" fill="#e0720b" font-weight="bold">Â</text>
+</svg>
+<div class="box given"><div class="t">Al-Kashi, Chasles <span class="b g">DONNÉ AU DS</span></div>
+<p><span class="f">a² = b² + c² − 2bc cos Â</span> (a = côté en face de Â ; b et c = les deux côtés qui touchent Â)</p>
+<p>Pour trouver un angle : <span class="f">cos Â = (b² + c² − a²) / (2bc)</span>, puis arccos (calculatrice).</p>
+<p>Si Â = 90° : cos Â = 0, on retrouve Pythagore a² = b² + c².</p>
+<p>Chasles : <span class="f">AB⃗ + BC⃗ = AC⃗</span></p></div>
+<div class="box prop"><div class="t">À savoir <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>Pythagore</b> (triangle rectangle en A) : BC² = AB² + AC². Réciproque : si BC² = AB² + AC² alors rectangle en A.</li>
+<li><b>Inégalité triangulaire</b> : AC ≤ AB + BC ; ‖u⃗ + v⃗‖ ≤ ‖u⃗‖ + ‖v⃗‖.</li>
+<li>Somme des angles d'un triangle = π (180°).</li>
+<li>Triangle rectangle : <b>cos = adjacent/hypoténuse</b> ; <b>sin = opposé/hypoténuse</b> ; <b>tan = opposé/adjacent</b> <span class="b g">DONNÉ</span>.</li>
+<li>Distances : droite d(A,B) = |x_B − x_A| ; plan d(A,B) = √((x_B−x_A)² + (y_B−y_A)²) ; espace : + (z_B−z_A)².</li>
+<li>Droite du plan : <span class="f">ax + by + c = 0</span> ; plan de l'espace : <span class="f">ax + by + cz + d = 0</span>.</li>
+</ul></div>
+<div class="box meth"><div class="t">Quel théorème pour un triangle ?</div>
+<table>
+<tr><th>Je connais…</th><th>Je cherche…</th><th>J'utilise</th></tr>
+<tr><td>2 côtés et l'angle entre eux</td><td>3e côté</td><td>Al-Kashi</td></tr>
+<tr><td>3 côtés</td><td>un angle</td><td>Al-Kashi (cos Â = …)</td></tr>
+<tr><td>Triangle rectangle, 2 côtés</td><td>3e côté</td><td>Pythagore</td></tr>
+<tr><td>Triangle rectangle, 1 côté + 1 angle</td><td>un autre côté</td><td>cos / sin / tan</td></tr>
+</table></div>
+
+<div class="grid2">
+<div class="box prop"><div class="t">Périmètres <span class="b k">À SAVOIR</span></div>
+<ul><li>Triangle : a + b + c</li><li>Rectangle : 2(L + l)</li><li>Carré, losange : 4c</li><li>Parallélogramme, cerf-volant : 2(a + b)</li><li>Cercle : 2πr</li></ul></div>
+<div class="box prop"><div class="t">Aires <span class="b k">À SAVOIR</span></div>
+<ul><li>Rectangle : L × l ; carré : c²</li><li>Triangle : b × h / 2 ; triangle rectangle : a × b / 2</li><li>Losange, cerf-volant : D × d / 2</li><li>Parallélogramme : b × h</li><li>Trapèze : (B + b) × h / 2</li><li>Disque : πr² ; sphère : 4πr²</li></ul></div>
+</div>
+<div class="box prop"><div class="t">Volumes <span class="b k">À SAVOIR</span></div>
+<ul><li>Prisme droit / cylindre / pavé / cube : <b>aire de la base × hauteur</b> (pavé L×l×h ; cube c³ ; cylindre πr²h)</li>
+<li>Pyramide / cône : <b>1/3 × aire de la base × hauteur</b> (cône : 1/3 π r² h)</li>
+<li>Boule : 4/3 π r³</li></ul></div>
+<div class="box prop"><div class="t">Axiomes (poly)</div>
+<ol><li>Par 2 points passe une droite unique.</li><li>Un segment se prolonge en droite.</li><li>Un cercle est défini par son centre et un point.</li><li>Tous les angles droits sont égaux.</li><li>Par un point hors d'une droite passe une unique parallèle.</li><li>(espace) Par 3 points non alignés passe un unique plan.</li><li>Un plan contenant 2 points contient la droite qu'ils définissent.</li><li>Deux plans distincts sécants se coupent selon une droite.</li></ol></div>
+
+<!-- ======================= CHAPITRE 2 ======================= -->
+<h2 class="chap c2" id="ch2">Chapitre 2 – Géométrie vectorielle</h2>
+
+<h3 style="border-color:#7b3fe4" id="m-chasles">2.1 Vecteurs : définitions, Chasles, colinéarité</h3>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>Un vecteur = <b>direction + sens + norme</b>. AB⃗ = CD⃗ si même direction, sens, norme.</li>
+<li><b>Chasles</b> : AB⃗ + BC⃗ = AC⃗ <span class="b g">DONNÉ</span>. Aussi : AB⃗ = −BA⃗ ; AB⃗ = AC⃗ + CB⃗.</li>
+<li><b>Colinéaires</b> : u⃗ et v⃗ colinéaires ⇔ il existe α avec v⃗ = α u⃗ (même direction). Le vecteur opposé de u⃗ est −u⃗.</li>
+<li>‖α u⃗‖ = |α| ‖u⃗‖.</li>
+<li>Vecteur <b>unitaire</b> colinéaire à u⃗ ≠ 0⃗ : <span class="f">u⃗ / ‖u⃗‖</span>.</li>
+<li>u⃗ et v⃗ orthogonaux ⇔ u⃗·v⃗ = 0 ⇔ ‖u⃗+v⃗‖² = ‖u⃗‖² + ‖v⃗‖² (Pythagore).</li>
+<li>Règle du parallélogramme pour u⃗ + v⃗.</li>
+<li>Vecteur nul 0⃗ : norme 0.</li>
+</ul></div>
+<div class="box meth"><div class="t">Montrer que 3 points sont alignés / que 2 droites sont parallèles (avec Chasles)</div>
+<ol class="steps">
+<li>J'exprime chaque vecteur de l'énoncé avec <b>les mêmes deux vecteurs de base</b> (par exemple AB⃗ et AC⃗). Pour cela j'insère le point A avec Chasles : MN⃗ = MA⃗ + AN⃗.</li>
+<li>Je remplace les hypothèses (AM⃗ = ⅓ AB⃗, CN⃗ = ⅓ CA⃗, etc.). Je mets CA⃗ = −AC⃗ ; BC⃗ = BA⃗ + AC⃗ = −AB⃗ + AC⃗.</li>
+<li>Je développe et je regroupe : un coefficient devant AB⃗, un devant AC⃗.</li>
+<li>Je compare : si un vecteur = α × l'autre, ils sont <b>colinéaires</b> ⇒ droites parallèles. S'ils ont en plus un point commun ⇒ points alignés. Si MN⃗ = NP⃗ : N est le milieu de [MP] donc M, N, P alignés.</li>
+</ol></div>
+<div class="box meth"><div class="t">Trouver un point P défini par une relation (ex : 2PA⃗ − 3PB⃗ = AB⃗)</div>
+<ol class="steps">
+<li>Je remplace PB⃗ par PA⃗ + AB⃗ (Chasles) pour <b>n'avoir plus que PA⃗ et AB⃗</b>.</li>
+<li>2PA⃗ − 3(PA⃗ + AB⃗) = AB⃗ ⇒ −PA⃗ − 3AB⃗ = AB⃗ ⇒ PA⃗ = −4AB⃗ ⇒ <b>AP⃗ = 4AB⃗</b>.</li>
+<li>Conclusion : P est sur la droite (AB), à 4 fois la distance AB, du côté de B.</li>
+<li>Alignés : AP⃗ = 4AB⃗ est colinéaire à AB⃗ ⇒ A, B, P alignés.</li>
+<li>Cas 2PA⃗ − 2PB⃗ : = 2(PA⃗ − PB⃗) = 2(PA⃗ + BP⃗) = 2BA⃗.</li>
+</ol></div>
+
+<h3 style="border-color:#7b3fe4">2.2 Coordonnées</h3>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>AB⃗ a pour coordonnées (x_B − x_A ; y_B − y_A ; z_B − z_A)</b> : « arrivée − départ ».</li>
+<li>u⃗(a,b,c) + v⃗(a',b',c') = (a+a', b+b', c+c') ; α u⃗ = (αa, αb, αc).</li>
+<li>Colinéaires ⇔ coordonnées <b>proportionnelles</b> (ex : (1,2,3) et (2,4,6)). Non colinéaires si les rapports diffèrent.</li>
+<li>i⃗(1,0,0), j⃗(0,1,0), k⃗(0,0,1). Base orthonormée directe : vecteurs de norme 1, deux à deux orthogonaux, ordre direct (i⃗,j⃗,k⃗).</li>
+<li><b>Norme (base orthonormée UNIQUEMENT)</b> : plan <span class="f">‖u⃗‖ = √(x² + y²)</span> ; espace <span class="f">‖u⃗‖ = √(x² + y² + z²)</span>.</li>
+<li>Angle avec i⃗ : cos θ = x/‖u⃗‖ ; sin θ = y/‖u⃗‖ (base orthonormée). Réciproquement un vecteur de norme L à l'angle θ : <span class="f">(L cos θ ; L sin θ)</span>.</li>
+<li>Dans une base orthonormée, x = u⃗·i⃗ ; y = u⃗·j⃗ ; z = u⃗·k⃗.</li>
+</ul></div>
+<div class="box trap"><div class="t">Piège</div>
+<p>Si la base <b>n'est pas orthonormée</b>, ces formules (norme, produit scalaire en coordonnées) sont <b>fausses</b>. J'utilise alors Chasles, Al-Kashi, Pythagore, trigonométrie.</p></div>
+<div class="box meth"><div class="t">Exprimer un vecteur dans une base non orthonormée (exercice 2 TP)</div>
+<ol class="steps">
+<li>Je cherche α et β tels que AP⃗ = α AB⃗ + β AC⃗.</li>
+<li>Je passe par Chasles : AP⃗ = AB⃗ + BP⃗, puis je remplace BP⃗ à l'aide de l'hypothèse (par ex. BP⃗ = k BC⃗ avec BC⃗ = −AB⃗ + AC⃗).</li>
+<li>Je regroupe les AB⃗ et les AC⃗. Les coefficients sont α et β.</li>
+<li>Pour Q tel que AQ⃗ = 4/3 BA⃗ + 3 CA⃗ : BA⃗ = −AB⃗, CA⃗ = −AC⃗ ⇒ AQ⃗ = −4/3 AB⃗ − 3 AC⃗. Je compare avec AP⃗ : si les coefficients sont proportionnels, A, P, Q sont alignés.</li>
+</ol></div>
+<div class="box meth"><div class="t">Bras de robot / composantes avec un angle</div>
+<ol class="steps">
+<li>Je choisis un repère (axe x horizontal).</li>
+<li>Chaque segment de longueur L et d'angle θ par rapport à l'horizontale donne le vecteur <b>(L cos θ ; L sin θ)</b>.</li>
+<li>Je <b>somme</b> les composantes de PQ⃗ et QR⃗ : PR⃗ = PQ⃗ + QR⃗ (Chasles).</li>
+<li>Norme : <b>√(x² + y²)</b>. Angle par rapport à l'horizontale : tan θ = y/x, donc θ = arctan(y/x) (si x &gt; 0). Si x &lt; 0, j'ajoute π.</li>
+</ol></div>
+<div class="box ex"><div class="t">Changement de base orthonormée</div>
+<p>u⃗(2, 6) dans (i⃗, j⃗). La base (i⃗', j⃗') est tournée de π/3 : i⃗'(cos π/3 ; sin π/3) = (1/2 ; √3/2).</p>
+<p>Nouvelle abscisse x' = u⃗·i⃗' = 2·(1/2) + 6·(√3/2) = 1 + 3√3 ≈ 6,2.</p></div>
+<div class="box prop"><div class="t">Vecteur orthogonal dans le plan <span class="b k">À SAVOIR</span></div>
+<p>u⃗(a, b) ⇒ v⃗(−b, a) est orthogonal à u⃗ et de même norme (u⃗·v⃗ = −ab + ba = 0).</p></div>
+
+<h3 style="border-color:#7b3fe4" id="m-ps">2.3 Produit scalaire</h3>
+<div class="box given"><div class="t">Trois écritures <span class="b g">DONNÉ AU DS</span></div>
+<p>① <span class="f">u⃗·v⃗ = ‖u⃗‖ ‖v⃗‖ cos(u⃗, v⃗)</span></p>
+<p>② <span class="f">u⃗·v⃗ = ± ‖u⃗‖ ‖proj(v⃗)‖</span> (+ si même sens, − si sens opposés)</p>
+<p>③ <span class="f">u⃗·v⃗ = xx' + yy' + zz'</span> (base orthonormée)</p></div>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>Résultat = <b>un nombre</b> (jamais un vecteur).</li>
+<li>Commutatif : u⃗·v⃗ = v⃗·u⃗. Distributif : u⃗·(v⃗+w⃗) = u⃗·v⃗ + u⃗·w⃗. (αu⃗)·v⃗ = α(u⃗·v⃗).</li>
+<li><span class="f">u⃗·u⃗ = ‖u⃗‖²</span> donc ‖u⃗‖ = √(u⃗·u⃗).</li>
+<li><span class="f">u⃗·v⃗ = 0 ⇔ u⃗ ⟂ v⃗</span> (orthogonaux).</li>
+<li>Al-Kashi vectoriel : ‖u⃗ − v⃗‖² = ‖u⃗‖² + ‖v⃗‖² − 2 u⃗·v⃗.</li>
+<li>Angle : <span class="f">cos θ = <span class="fr"><span>u⃗·v⃗</span><span>‖u⃗‖ ‖v⃗‖</span></span></span> donc θ = arccos(…) ∈ [0 ; π].</li>
+<li>Travail d'une force : W = F⃗·AB⃗ = ‖AB⃗‖ ‖F⃗‖ cos(F⃗, AB⃗).</li>
+</ul></div>
+<div class="box meth"><div class="t">Calculer l'angle entre deux vecteurs (et l'angle BAC)</div>
+<ol class="steps">
+<li>Si l'énoncé donne des points : je calcule les vecteurs <b>partant du sommet de l'angle</b>. Pour BÂC : AB⃗ et AC⃗ (arrivée − départ).</li>
+<li>Je calcule le produit scalaire par les coordonnées : u⃗·v⃗ = xx' + yy' + zz'.</li>
+<li>Je calcule les deux normes : √(x²+y²+z²).</li>
+<li>cos θ = u⃗·v⃗ / (‖u⃗‖ ‖v⃗‖). Je <b>simplifie</b> la fraction exacte.</li>
+<li>Calculatrice (Casio FX92) : touche <b>SHIFT cos</b> pour cos⁻¹ ; je règle le <b>mode Radian</b> pour une réponse en rad, <b>Degré</b> pour une réponse en degrés. Je ne calcule que <b>la fin</b>, pas les valeurs intermédiaires arrondies.</li>
+<li>Pour « à 0,01 rad près et à 0,1° près » : je calcule θ en radian, j'arrondis ; puis je calcule en degrés, j'arrondis séparément.</li>
+</ol></div>
+<div class="box meth"><div class="t">Montrer que deux vecteurs sont orthogonaux</div>
+<p>Je calcule u⃗·v⃗ = xx' + yy' + zz'. Si = 0 ⇒ orthogonaux (cos θ = 0 ⇒ θ = π/2).</p></div>
+<div class="box meth"><div class="t">Vecteur unitaire (ou trouver k pour qu'un vecteur soit unitaire)</div>
+<ol class="steps">
+<li>Pour rendre u⃗ unitaire : je calcule ‖u⃗‖, puis <b>je divise chaque coordonnée par ‖u⃗‖</b>.</li>
+<li>Pour trouver k : j'écris <b>‖w⃗‖ = 1</b> donc w_x² + w_y² + w_z² = 1 (je mets au carré, plus de racine). J'isole k², puis k = ±√(…).</li>
+<li>Pour « montrer que v⃗(cos θ ; sin θ) est unitaire » : cos²θ + sin²θ = 1 ⇒ ‖v⃗‖ = 1.</li>
+</ol></div>
+
+<h3 style="border-color:#7b3fe4" id="m-pv">2.4 Produit vectoriel (espace uniquement)</h3>
+<svg viewBox="0 0 320 190" width="470" role="img" aria-label="Produit vectoriel et aire">
+<polygon points="50,150 210,150 290,80 130,80" fill="#efe6ff" stroke="#7b3fe4" stroke-width="2"/>
+<line x1="50" y1="150" x2="206" y2="150" stroke="#d62839" stroke-width="4"/><polygon points="212,150 200,144 200,156" fill="#d62839"/>
+<line x1="50" y1="150" x2="127" y2="84" stroke="#2563eb" stroke-width="4"/><polygon points="132,80 120,83 127,91" fill="#2563eb"/>
+<line x1="50" y1="150" x2="50" y2="36" stroke="#1a9e4b" stroke-width="4"/><polygon points="50,30 44,42 56,42" fill="#1a9e4b"/>
+<text x="120" y="170" fill="#d62839" font-weight="bold">u⃗</text><text x="78" y="105" fill="#2563eb" font-weight="bold">v⃗</text>
+<text x="58" y="40" fill="#1a9e4b" font-weight="bold">u⃗ ∧ v⃗ (⟂ au plan)</text>
+<text x="165" y="118" fill="#7b3fe4" font-weight="bold">Aire = ‖u⃗ ∧ v⃗‖</text>
+</svg>
+<div class="box given"><div class="t">Donné au DS <span class="b g">DONNÉ AU DS</span> (seulement le nom)</div>
+<p>« Produit vectoriel : règle du gamma ». <b>La formule n'est pas écrite</b> : je dois savoir la règle.</p></div>
+<div class="box prop"><div class="t">Définition et propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>Résultat = <b>un vecteur</b>.</li>
+<li><b>Direction</b> : orthogonale à u⃗ <b>et</b> à v⃗. <b>Sens</b> : (u⃗, v⃗, u⃗∧v⃗) est direct (règle de la main droite : pouce = u⃗, index = v⃗, majeur = u⃗∧v⃗).</li>
+<li><b>Norme</b> : <span class="f">‖u⃗∧v⃗‖ = ‖u⃗‖ ‖v⃗‖ |sin(u⃗, v⃗)|</span>.</li>
+<li>Base orthonormée directe : i⃗∧j⃗ = k⃗ ; j⃗∧k⃗ = i⃗ ; k⃗∧i⃗ = j⃗.</li>
+<li>Anticommutatif : v⃗∧u⃗ = −u⃗∧v⃗. u⃗∧u⃗ = 0⃗. Distributif. (αu⃗)∧v⃗ = α(u⃗∧v⃗). <b>Pas associatif.</b></li>
+<li>u⃗ et v⃗ colinéaires ⇔ u⃗∧v⃗ = 0⃗.</li>
+<li><b>Aire du parallélogramme</b> de côtés u⃗ et v⃗ = ‖u⃗∧v⃗‖. <b>Aire du triangle</b> = ½ ‖u⃗∧v⃗‖.</li>
+<li>Angle (non orienté) : sin θ = ‖u⃗∧v⃗‖/(‖u⃗‖‖v⃗‖). Attention : θ = arcsin(…) si aigu, π − arcsin(…) si obtus. <b>Je préfère le produit scalaire (arccos)</b>, qui donne directement l'angle.</li>
+</ul></div>
+<div class="box meth"><div class="t">Calcul en composantes : règle du gamma</div>
+<p>u⃗(a, b, c) et v⃗(a', b', c').</p>
+<ol class="steps">
+<li>J'écris les deux vecteurs <b>en colonnes côte à côte</b>.</li>
+<li>1re composante (x) : je <b>cache</b> la 1re ligne et je fais « en croix » avec les 2 lignes restantes : <span class="f">b c' − c b'</span>.</li>
+<li>2e composante (y) : je cache la 2e ligne, je prends la 3e et la 1re <b>dans cet ordre</b> (le gamma « se retourne ») : <span class="f">c a' − a c'</span>.</li>
+<li>3e composante (z) : je cache la 3e ligne : <span class="f">a b' − b a'</span>.</li>
+<li><b>Vérification obligatoire</b> : (u⃗∧v⃗)·u⃗ = 0 et (u⃗∧v⃗)·v⃗ = 0.</li>
+</ol>
+<p><span class="f">u⃗ ∧ v⃗ = (u_y v_z − u_z v_y ; u_z v_x − u_x v_z ; u_x v_y − u_y v_x)</span></p></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>u⃗(1, 2, 3), v⃗(4, 5, 6) : x = 2·6 − 3·5 = −3 ; y = 3·4 − 1·6 = 6 ; z = 1·5 − 2·4 = −3. u⃗∧v⃗ = (−3, 6, −3). Vérif : (−3)(1) + 6·2 + (−3)·3 = −3 + 12 − 9 = 0 ✓.</p></div>
+<div class="box meth"><div class="t">Aire d'un parallélogramme ABCD donné par ses points (et triangle)</div>
+<ol class="steps">
+<li>Je prends <b>deux côtés qui partent du même sommet</b> : AB⃗ et AD⃗.</li>
+<li>Je vérifie que c'est bien un parallélogramme : AB⃗ = DC⃗.</li>
+<li>Je calcule AB⃗∧AD⃗ (règle du gamma).</li>
+<li>Aire = <b>‖AB⃗∧AD⃗‖ = √(x²+y²+z²)</b>. Triangle ABD : divisé par 2.</li>
+</ol></div>
+<div class="box meth"><div class="t">Vecteur unitaire orthogonal à u⃗ et v⃗</div>
+<p>w⃗ = u⃗∧v⃗ (orthogonal aux deux), puis je divise par sa norme : <b>w⃗/‖w⃗‖</b>. (Le vecteur opposé convient aussi.)</p></div>
+
+<h3 style="border-color:#7b3fe4" id="m-proj">2.5 Projection orthogonale</h3>
+<svg viewBox="0 0 330 160" width="480" role="img" aria-label="Projeté sur une droite">
+<line x1="10" y1="120" x2="320" y2="120" stroke="#333" stroke-width="2"/>
+<text x="290" y="112" font-weight="bold">droite d</text>
+<line x1="30" y1="120" x2="200" y2="40" stroke="#d62839" stroke-width="4"/><polygon points="205,37 193,37 198,48" fill="#d62839"/>
+<line x1="30" y1="120" x2="200" y2="120" stroke="#1a9e4b" stroke-width="6"/>
+<line x1="200" y1="40" x2="200" y2="120" stroke="#555" stroke-dasharray="5 4" stroke-width="2"/>
+<path d="M 190 120 L 190 110 L 200 110" fill="none" stroke="#555" stroke-width="2"/>
+<line x1="30" y1="140" x2="90" y2="140" stroke="#2563eb" stroke-width="4"/><polygon points="94,140 84,135 84,145" fill="#2563eb"/>
+<text x="38" y="156" fill="#2563eb" font-weight="bold">v⃗d (unitaire)</text>
+<text x="100" y="72" fill="#d62839" font-weight="bold">u⃗</text>
+<text x="100" y="112" fill="#1a9e4b" font-weight="bold">p⃗ = (u⃗·v⃗d) v⃗d</text>
+<text x="52" y="108" fill="#e0720b" font-weight="bold">θ</text>
+</svg>
+<div class="box given"><div class="t">Projections <span class="b g">DONNÉ AU DS</span></div>
+<p>Sur une droite (d) de vecteur directeur <b>unitaire</b> v⃗_d : <span class="f">p⃗ = (u⃗ · v⃗_d) v⃗_d</span>.</p>
+<p>Sur un plan (P) de vecteur normal <b>unitaire</b> v⃗_P : <span class="f">p⃗ = v⃗_P ∧ u⃗ ∧ v⃗_P</span>.</p></div>
+<div class="box prop"><div class="t">Formes utiles <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>Droite, vecteur non unitaire v⃗</b> : <span class="f">p⃗ = <span class="fr"><span>u⃗·v⃗</span><span>‖v⃗‖²</span></span> v⃗</span>. Norme : ‖p⃗‖ = ‖u⃗‖ |cos θ|.</li>
+<li><b>Plan, normal n⃗ non unitaire</b> : <span class="f">p⃗ = u⃗ − <span class="fr"><span>u⃗·n⃗</span><span>‖n⃗‖²</span></span> n⃗</span>. Si n⃗ est unitaire : p⃗ = u⃗ − (u⃗·n⃗) n⃗. Norme de p⃗ : ‖u⃗‖ |sin θ|.</li>
+<li>Donc : <b>projeté sur le plan = u⃗ − projeté sur la normale</b>.</li>
+<li>Écriture du DS : n⃗ ∧ (u⃗ ∧ n⃗) = (n⃗ ∧ u⃗) ∧ n⃗ = u⃗ − (u⃗·n⃗)n⃗ (pour n⃗ unitaire).</li>
+</ul></div>
+<svg viewBox="0 0 330 170" width="480" role="img" aria-label="Projeté sur un plan">
+<polygon points="30,140 230,140 300,95 100,95" fill="#efe6ff" stroke="#7b3fe4" stroke-width="2"/>
+<text x="40" y="132" fill="#7b3fe4" font-weight="bold">plan (P)</text>
+<line x1="160" y1="118" x2="160" y2="30" stroke="#2563eb" stroke-width="4"/><polygon points="160,24 154,36 166,36" fill="#2563eb"/>
+<text x="168" y="42" fill="#2563eb" font-weight="bold">n⃗ (normal, unitaire)</text>
+<line x1="160" y1="118" x2="255" y2="52" stroke="#d62839" stroke-width="4"/><polygon points="259,49 247,50 253,60" fill="#d62839"/>
+<text x="228" y="40" fill="#d62839" font-weight="bold">u⃗</text>
+<line x1="160" y1="118" x2="255" y2="118" stroke="#1a9e4b" stroke-width="5"/>
+<line x1="255" y1="52" x2="255" y2="118" stroke="#555" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="190" y="136" fill="#1a9e4b" font-weight="bold">p⃗ = u⃗ − (u⃗·n⃗)n⃗</text>
+<text x="259" y="90" fill="#555">(u⃗·n⃗) n⃗</text>
+</svg>
+<div class="box meth"><div class="t">Projeté orthogonal sur une droite</div>
+<ol class="steps">
+<li>J'identifie le vecteur directeur v⃗ de la droite (donné, ou calculé : droite ax+by+c=0 ⇒ v⃗(−b ; a)).</li>
+<li>Je calcule u⃗·v⃗ (nombre) et ‖v⃗‖².</li>
+<li>p⃗ = (u⃗·v⃗)/‖v⃗‖² × v⃗ (si v⃗ non unitaire). Je multiplie <b>chaque coordonnée de v⃗</b> par ce nombre.</li>
+<li>Vérif : u⃗ − p⃗ est orthogonal à v⃗ ((u⃗−p⃗)·v⃗ = 0).</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple : projeter sur un vecteur du plan</div>
+<p>u⃗(−4, 6), v⃗(2, 6). u⃗·v⃗ = −8 + 36 = 28 ; ‖v⃗‖² = 4 + 36 = 40. p⃗ = (28/40)(2, 6) = 0,7(2, 6) = (1,4 ; 4,2).</p>
+<p>Vérif : u⃗ − p⃗ = (−5,4 ; 1,8) ; (u⃗−p⃗)·v⃗ = −10,8 + 10,8 = 0 ✓.</p></div>
+<div class="box meth"><div class="t">Projeté orthogonal sur un plan</div>
+<ol class="steps">
+<li>Je lis le <b>normal</b> n⃗(a, b, c) dans l'équation du plan ax+by+cz+d=0.</li>
+<li>Je calcule u⃗·n⃗ et ‖n⃗‖² = a²+b²+c².</li>
+<li><b>p⃗ = u⃗ − (u⃗·n⃗)/‖n⃗‖² × n⃗</b> (coordonnée par coordonnée).</li>
+<li>Vérif : p⃗·n⃗ = 0.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>P : x − 2y + 3z − 4 = 0, u⃗(−2, 1, 1). n⃗(1, −2, 3), ‖n⃗‖² = 14, u⃗·n⃗ = −2 − 2 + 3 = −1.</p>
+<p>p⃗ = u⃗ + (1/14)n⃗ = (−2 + 1/14 ; 1 − 2/14 ; 1 + 3/14) = (−27/14 ; 12/14 ; 17/14). Vérif : (−27 − 24 + 51)/14 = 0 ✓.</p></div>
+<div class="box trap"><div class="t">Piège</div>
+<p>Si on te dit « projeté sur la droite de vecteur directeur v⃗_P », v⃗_P est le <b>normal du plan</b> mais ici on le prend comme <b>direction d'une droite</b> : on applique la formule droite (u⃗·v⃗)v⃗, pas la formule plan.</p></div>
+
+<h3 style="border-color:#7b3fe4" id="m-plan">2.6 Droites, plans, exercices types</h3>
+<div class="box prop"><div class="t">Équations <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>Droite du plan <span class="f">ax + by + c = 0</span> : vecteur <b>directeur</b> (−b ; a), vecteur <b>normal</b> (a ; b).</li>
+<li>Plan de l'espace <span class="f">ax + by + cz + d = 0</span> : vecteur <b>normal</b> n⃗(a, b, c).</li>
+<li>Normal à un plan (ABC) : vecteur orthogonal à AB⃗ <b>et</b> AC⃗ (non colinéaires).</li>
+<li>Deux plans <b>perpendiculaires</b> ⇔ normaux orthogonaux (n⃗·n⃗' = 0). <b>Parallèles</b> ⇔ normaux colinéaires.</li>
+</ul></div>
+<div class="box meth"><div class="t">Montrer que A, B, C ne sont pas alignés</div>
+<p>Je calcule AB⃗ et AC⃗. Je regarde si leurs coordonnées sont proportionnelles. Si non ⇒ non colinéaires ⇒ non alignés. (Ou AB⃗∧AC⃗ ≠ 0⃗.)</p></div>
+<div class="box meth"><div class="t">Montrer que n⃗ est normal au plan (ABC)</div>
+<ol class="steps">
+<li>Je montre d'abord que A, B, C ne sont pas alignés.</li>
+<li>Je calcule AB⃗ et AC⃗.</li>
+<li>Je calcule n⃗·AB⃗ et n⃗·AC⃗. Si les deux valent 0 ⇒ n⃗ normal au plan.</li>
+</ol></div>
+<div class="box meth"><div class="t">Équation cartésienne d'un plan avec un point et un normal</div>
+<ol class="steps">
+<li>Normal n⃗(a, b, c) donne ax + by + cz + d = 0.</li>
+<li>Je remplace x, y, z par les coordonnées du point A du plan : a·x_A + b·y_A + c·z_A + d = 0.</li>
+<li>J'isole d. Je réécris l'équation complète.</li>
+<li>Avec trois points : normal = AB⃗ ∧ AC⃗ (étape 0).</li>
+</ol></div>
+<div class="box meth"><div class="t">Deux vecteurs directeurs d'un plan</div>
+<p>Je cherche deux vecteurs <b>orthogonaux à n⃗</b> et non colinéaires. Pour n⃗(1, 1, −1) : je choisis (x, y) et je calcule z. (1, 0, z) : 1 + 0 − z = 0 ⇒ z = 1 ⇒ (1, 0, 1). (0, 1, z) : 1 − z = 0 ⇒ (0, 1, 1). Non colinéaires ✓.</p></div>
+<div class="box meth"><div class="t">Vrai / faux sur deux plans</div>
+<p>« Se coupent perpendiculairement » : n⃗·n⃗' = 0 ? « Parallèles » : n⃗' = α n⃗ ? Pour (P) et (ABC) : je calcule le normal de (ABC) avec AB⃗∧AC⃗ ou je teste si n⃗_P est orthogonal à AB⃗ et AC⃗.</p></div>
+<div class="box meth"><div class="t">Expressions bien définies ? nombre ou vecteur ?</div>
+<table>
+<tr><th>Opération</th><th>Résultat</th></tr>
+<tr><td>vecteur + vecteur</td><td>vecteur</td></tr>
+<tr><td>nombre × vecteur</td><td>vecteur</td></tr>
+<tr><td>vecteur · vecteur</td><td><b>nombre</b></td></tr>
+<tr><td>vecteur ∧ vecteur (espace)</td><td><b>vecteur</b></td></tr>
+<tr><td>‖vecteur‖</td><td>nombre</td></tr>
+<tr><td>nombre + vecteur</td><td class="neg">NON défini</td></tr>
+<tr><td>vecteur · nombre ; vecteur ∧ nombre</td><td class="neg">NON défini</td></tr>
+</table>
+<p>Je lis de l'intérieur vers l'extérieur : d'abord les parenthèses, je note à chaque étape « nombre » ou « vecteur ». Ex : u⃗·(v⃗∧w⃗) = vecteur ∧ → vecteur, puis vecteur·vecteur → nombre ✓ ; u⃗∧(v⃗·w⃗) : v⃗·w⃗ est un nombre, u⃗∧nombre ✗ ; (u⃗·v⃗)w⃗ : nombre × vecteur → vecteur ✓.</p></div>
+<div class="box meth"><div class="t">Cube : produits scalaires et angles</div>
+<ol class="steps">
+<li>Je place un repère orthonormé : A à l'origine, AB⃗ = i⃗, AD⃗ = j⃗, AE⃗ = k⃗ (arête 1).</li>
+<li>Je donne les coordonnées de tous les points.</li>
+<li>Je calcule les vecteurs (arrivée − départ), puis le produit scalaire (xx'+yy'+zz').</li>
+<li>Angle IĴH : vecteurs JI⃗ et JH⃗, cos = produit scalaire / produit des normes, puis arccos.</li>
+</ol></div>
+
+<!-- ======================= CHAPITRE 3 ======================= -->
+<h2 class="chap c3" id="ch3">Chapitre 3 – Polynômes, équations, inéquations</h2>
+
+<h3 style="border-color:#e0720b">3.1 Degré 1</h3>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>ax + b = 0 ⇔ x = −b/a (a ≠ 0). Une seule solution.</li>
+<li>ax + b ≥ 0 ⇔ x ≥ −b/a si a &gt; 0 ; <b>x ≤ −b/a si a &lt; 0</b>.</li>
+<li class="neg">Je multiplie ou divise par un <b>nombre négatif</b> ⇒ <b>je retourne le sens de l'inégalité</b>.</li>
+<li>Signe de ax + b : signe de a à droite de la racine, signe de −a à gauche.</li>
+</ul></div>
+
+<h3 style="border-color:#e0720b" id="m-deg2">3.2 Degré 2</h3>
+<div class="box given"><div class="t">Second degré <span class="b g">DONNÉ AU DS</span></div>
+<p><b>Δ = b² − 4ac</b></p>
+<ul>
+<li>Δ &gt; 0 : 2 racines réelles <span class="f">x₁ = (−b − √Δ)/2a</span> ; <span class="f">x₂ = (−b + √Δ)/2a</span> ; ax²+bx+c = a(x−x₁)(x−x₂), du signe de a à l'extérieur des racines.</li>
+<li>Δ = 0 : racine double x₀ = −b/2a ; ax²+bx+c = a(x−x₀)², du signe de a.</li>
+<li>Δ &lt; 0 : pas de racine réelle ; ax²+bx+c du signe de a. Racines complexes x = (−b ± i√(−Δ))/2a (<span class="neg">le DS écrit i√Δ : il faut lire i√(−Δ) = i√|Δ|</span>).</li>
+</ul></div>
+<div class="box prop"><div class="t">À savoir en plus <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>Forme canonique : <span class="f">ax²+bx+c = a[(x + b/2a)² − Δ/4a²]</span>.</li>
+<li>Cas particulier : x² = k ⇔ x = ±√k si k &gt; 0 ; x = 0 si k = 0 ; pas de solution réelle si k &lt; 0 (complexes ±i√(−k)).</li>
+<li>Signe : « à l'intérieur des racines c'est le signe de −a ; à l'extérieur le signe de a ; nul en les racines ».</li>
+<li>Identités remarquables <span class="b g">DONNÉ</span> : (a+b)² = a²+2ab+b² ; (a−b)² = a²−2ab+b² ; (a+b)(a−b) = a²−b².</li>
+<li>i² = −1 ; nombre complexe a + ib ; √c = i√(−c) si c &lt; 0.</li>
+<li><b>BONUS</b> (vérification) : x₁ + x₂ = −b/a ; x₁x₂ = c/a.</li>
+</ul></div>
+<div class="box meth"><div class="t">Résoudre ax²+bx+c = 0</div>
+<ol class="steps">
+<li>J'identifie <b>a, b, c</b> (avec leur signe).</li>
+<li>Je calcule Δ = b² − 4ac. J'écris les calculs.</li>
+<li>Δ &gt; 0 → deux racines (±√Δ). Δ = 0 → une racine −b/2a. Δ &lt; 0 → aucune réelle.</li>
+<li>Je vérifie une racine en remplaçant.</li>
+</ol></div>
+<div class="box meth"><div class="t">Résoudre ax²+bx+c ≥ 0 (ou &gt;, ≤, &lt;)</div>
+<ol class="steps">
+<li>Je calcule les racines réelles (si Δ ≥ 0).</li>
+<li>Je regarde le <b>signe de a</b>.</li>
+<li>a &gt; 0 : ≥ 0 à l'extérieur des racines (] −∞ ; x₁] ∪ [x₂ ; +∞ [). a &lt; 0 : ≥ 0 entre les racines ([x₁ ; x₂]).</li>
+<li>Δ &lt; 0 : signe de a partout ⇒ solution ℝ ou ∅.</li>
+<li>Crochets <b>fermés</b> si ≥ ou ≤, <b>ouverts</b> si &gt; ou &lt;. Je dessine un petit tableau de signes.</li>
+</ol></div>
+
+<h3 style="border-color:#e0720b">3.3 Généralités sur les polynômes</h3>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>P(x) = aₙxⁿ + … + a₁x + a₀ ; si aₙ ≠ 0 : <b>deg P = n</b>. Polynôme nul : deg = −∞.</li>
+<li><b>deg(PQ) = deg P + deg Q</b> ; <b>deg(P+Q) ≤ max(deg P, deg Q)</b>.</li>
+<li>deg(P') = deg P − 1.</li>
+<li><b>Égalité de polynômes</b> : deux polynômes sont égaux ⇔ <b>mêmes coefficients</b> pour chaque puissance de x ⇔ P(x) = Q(x) pour tout x.</li>
+<li>Un polynôme de degré n a <b>au plus n racines réelles</b>.</li>
+<li>Tout polynôme de degré n ≥ 1 a exactement n racines <b>complexes</b> (avec multiplicité). Tout polynôme de degré <b>impair</b> a au moins une racine réelle.</li>
+<li>Identité : <span class="f">xᵈ − aᵈ = (x − a)(x^(d−1) + a x^(d−2) + … + a^(d−1))</span>.</li>
+</ul></div>
+<div class="box meth"><div class="t">Trouver un polynôme avec des conditions (identification / système)</div>
+<ol class="steps">
+<li>Je donne la <b>forme générale</b> avec le degré demandé : « degré ≤ 2 » ⇒ P(x) = ax² + bx + c.</li>
+<li>Chaque condition P(x₀) = y₀ devient une équation en a, b, c.</li>
+<li>Je résous le système (substitution).</li>
+<li>Pour P' = 4P : si deg P = n ≥ 1, deg P' = n − 1 ≠ deg(4P) = n : impossible ⇒ <b>P = 0</b>.</li>
+<li>Pour une égalité de polynômes avec inconnues : je développe le côté compliqué et j'<b>identifie coefficient par coefficient</b>.</li>
+</ol></div>
+
+<h3 style="border-color:#e0720b" id="m-div">3.4 Division euclidienne et racines</h3>
+<div class="box prop"><div class="t">Théorèmes <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>Division euclidienne</b> : A = BQ + R avec <b>deg R &lt; deg B</b> (Q et R uniques). Si deg A &lt; deg B : Q = 0, R = A.</li>
+<li>Le <b>reste</b> de la division de P par (x − a) est le nombre <b>P(a)</b>.</li>
+<li><b>a est racine de P (P(a)=0) ⇔ (x − a) divise P</b> ⇔ P = (x − a)Q.</li>
+<li>Reste nul ⇔ B divise A.</li>
+<li>Polynômes <b>irréductibles sur ℝ</b> : degré 1 (αx+β) ; degré 2 avec <b>Δ &lt; 0</b>. Rien d'autre.</li>
+<li><b>Décomposition</b> : tout polynôme = a × (facteurs (x − γ)^k) × (facteurs (x²+px+q) avec p²−4q &lt; 0).</li>
+</ul></div>
+<div class="box meth"><div class="t">M-Div : division euclidienne posée (A par B)</div>
+<ol class="steps">
+<li>J'écris A et B, <b>dans l'ordre décroissant des puissances</b>, en laissant un trou (0x²) si une puissance manque.</li>
+<li>Je divise le <b>terme de plus haut degré de A</b> par celui de B : c'est le 1er terme de Q.</li>
+<li>Je <b>multiplie</b> ce terme par B. Je <b>soustrais</b> à A (attention aux signes : je change tous les signes).</li>
+<li>Je recommence avec le reste obtenu à la place de A.</li>
+<li>Je m'arrête quand <b>deg(reste) &lt; deg(B)</b>.</li>
+<li>Je vérifie : A = B × Q + R (je développe).</li>
+</ol>
+<pre>  2x³ −  x² + 3x − 1   |  x − 1
+−(2x³ − 2x²)            |-----------------
+  ─────────────          |  2x² + x + 4   (quotient Q)
+        x² + 3x − 1
+      −(x² −  x)
+      ─────────────
+            4x − 1
+          −(4x − 4)
+          ─────────
+                 3      (reste R)</pre>
+<p>Donc 2x³ − x² + 3x − 1 = (x − 1)(2x² + x + 4) + 3.</p></div>
+<div class="box meth"><div class="t">Variante : division par identification</div>
+<p>Pour B de degré 1 et A de degré 3 : Q = ax² + bx + c, R = d (constante). J'écris A = BQ + R, je développe, j'égalise les coefficients de x³, x², x, 1 : j'obtiens a, b, c, d.</p></div>
+<div class="box meth"><div class="t">Trouver une racine « évidente »</div>
+<ol class="steps">
+<li>Je teste dans cet ordre : <b>0, 1, −1, 2, −2, 3, −3</b>… en calculant P(a).</li>
+<li>Les candidats entiers sont les <b>diviseurs du terme constant</b> a₀. (Les candidats fractions p/q : p divise a₀ et q divise le coefficient dominant.)</li>
+<li>Pour chaque essai j'écris le calcul complet de P(a) (surtout avec les puissances de −1 et −2).</li>
+<li>Quand P(a) = 0, je garde a.</li>
+</ol></div>
+<div class="box meth"><div class="t">Factoriser P et le décomposer en irréductibles</div>
+<ol class="steps">
+<li>Je trouve les racines évidentes (une ou deux : a₁, a₂).</li>
+<li>Je divise P par (x−a₁)(x−a₂) (je développe ce produit avant de diviser). Je trouve Q (degré 2 si P est de degré 4).</li>
+<li>Je calcule <b>Δ de Q</b>. Si Δ ≥ 0, Q se factorise encore avec ses racines. Si <b>Δ &lt; 0</b> : Q est <b>irréductible</b>.</li>
+<li>J'écris P = a (x−a₁)(x−a₂) Q, avec le coefficient dominant a devant.</li>
+<li>Je <b>justifie</b> en écrivant : « les facteurs de degré 1 sont irréductibles ; x²+… a Δ = … &lt; 0 donc est irréductible ».</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple du poly</div>
+<p>P = x⁴ − 2x² − 3x − 2. Racines évidentes x = −1 et x = 2. (x+1)(x−2) = x² − x − 2. P = (x² − x − 2)(x² + x + 1).</p>
+<p>x² + x + 1 : Δ = 1 − 4 = −3 &lt; 0 ⇒ irréductible. <b>P = (x+1)(x−2)(x²+x+1)</b>.</p></div>
+
+<h3 style="border-color:#e0720b">3.5 Degré 3 et inéquations</h3>
+<div class="box meth"><div class="t">Résoudre ax³+bx²+cx+d = 0</div>
+<ol class="steps">
+<li>Je trouve une racine x₀ (évidente, ou par dichotomie : §4.9).</li>
+<li>Je factorise par (x − x₀) : division euclidienne ou identification. J'obtiens (x − x₀) × (polynôme degré 2).</li>
+<li>Je résous le degré 2 avec Δ.</li>
+<li>Je liste toutes les solutions.</li>
+</ol></div>
+<div class="box meth"><div class="t">Résoudre P(x) ≥ 0 (degré 3 ou plus)</div>
+<ol class="steps">
+<li>Je factorise P en facteurs de degré 1 et 2.</li>
+<li>Je cherche les racines de chaque facteur et je les <b>classe dans l'ordre croissant</b>.</li>
+<li>Je fais un <b>tableau de signes</b> : une ligne par facteur, une ligne pour le produit. Pour chaque facteur de degré 1 : signe de a à droite. Pour chaque degré 2 : règle du signe de a à l'extérieur.</li>
+<li>Règle des signes pour la ligne produit.</li>
+<li>Je lis où P ≥ 0. Crochets fermés aux racines si ≥.</li>
+<li>Contrôle : P(x) pour x très grand a le signe du coefficient dominant.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple du poly (corrigé)</div>
+<p>P = 7x³ − 24x² + 8x + 3. x₀ = 3 : P(3) = 189 − 216 + 24 + 3 = 0 ✓. P = (x − 3)(7x² − 3x − 1).</p>
+<p>7x²−3x−1 : Δ = 9 + 28 = 37, x = (3 ± √37)/14 ⇒ <b>x ≈ −0,22</b> et <b>x ≈ 0,65</b> (le poly écrit 0,22 : erreur de signe).</p>
+<p>Racines classées : −0,22 &lt; 0,65 &lt; 3. Pour x grand, P &gt; 0.</p>
+<table>
+<tr><th>x</th><th class="c">−∞</th><th class="c">−0,22</th><th class="c">0,65</th><th class="c">3</th><th class="c">+∞</th></tr>
+<tr><td>P(x)</td><td class="c neg">−</td><td class="c">0</td><td class="c pos">+ … 0 … </td><td class="c">0</td><td class="c pos">+</td></tr>
+<tr><td>Signe par intervalle</td><td class="c">]−∞ ; −0,22[ : −</td><td class="c">]−0,22 ; 0,65[ : +</td><td class="c">]0,65 ; 3[ : −</td><td class="c">]3 ; +∞[ : +</td><td></td></tr>
+</table>
+<p>Solutions de P ≥ 0 : <b>[(3−√37)/14 ; (3+√37)/14] ∪ [3 ; +∞[</b>.</p></div>
+
+<div class="box meth" id="m-bicar"><div class="t">Bicarrée ax⁴ + bx² + c = 0 ou ≥ 0</div>
+<ol class="steps">
+<li>Je reconnais : que des puissances <b>paires</b> (x⁴, x², constante).</li>
+<li>Je pose <b>X = x²</b> (donc x⁴ = X²). Je précise : <b>X ≥ 0</b>.</li>
+<li>Je résous aX² + bX + c = 0 (ou ≥ 0) avec Δ.</li>
+<li>Je <b>garde seulement les X ≥ 0</b>.</li>
+<li>Pour chaque X₀ gardé, je résous x² = X₀ ⇒ x = ±√X₀. (Si X₀ &lt; 0 : aucune solution réelle.)</li>
+<li>Pour factoriser : aX²+bX+c = a(X−X₁)(X−X₂) ⇒ a(x²−X₁)(x²−X₂). Pour chaque facteur x² − X₁ : si X₁ &gt; 0 = (x−√X₁)(x+√X₁) ; si X₁ &lt; 0 : x² + |X₁| a Δ &lt; 0 donc <b>irréductible</b>.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemples</div>
+<p>2x⁴ + 5x² − 3 ≥ 0. X = x² ≥ 0. 2X²+5X−3 : Δ = 25 + 24 = 49, X = (−5 ± 7)/4 ⇒ X = −3 ou X = 1/2. 2X²+5X−3 ≥ 0 ⇔ X ≤ −3 ou X ≥ 1/2. Avec X ≥ 0 : X ≥ 1/2 ⇒ x² ≥ 1/2 ⇒ <b>x ≤ −1/√2 ou x ≥ 1/√2</b>.</p>
+<p>x⁴ + 5x² − 6 : X² + 5X − 6 = (X + 6)(X − 1) ⇒ (x² + 6)(x² − 1) = <b>(x² + 6)(x − 1)(x + 1)</b>. x²+6 : Δ = −24 &lt; 0 irréductible.</p>
+<p>x⁴ + 1 = (x²+1)² − 2x² = <b>(x² + √2 x + 1)(x² − √2 x + 1)</b> (identité a²−b²).</p></div>
+<div class="box meth"><div class="t">Degré 4 général (non bicarrée)</div>
+<p>(1) Racine réelle évidente ⇒ même méthode que le degré 3. (2) Sinon : produit de deux degrés 2 : (u₁x²+v₁x+w₁)(u₂x²+v₂x+w₂), je développe, j'identifie les coefficients.</p></div>
+<div class="box meth"><div class="t">Équations et inéquations avec fractions (et racines)</div>
+<ol class="steps">
+<li><b>Condition d'existence</b> d'abord : dénominateur ≠ 0 ; ce qui est sous √ ≥ 0. Je note les valeurs interdites.</li>
+<li>Équation : je mets tout du même côté, au <b>même dénominateur</b>, numérateur = 0.</li>
+<li>Inéquation : je ne multiplie <b>jamais</b> par le dénominateur (signe inconnu). Je mets sous la forme N(x)/D(x) ≥ 0, tableau de signes de N et D, signe du quotient.</li>
+<li>Valeurs interdites : crochets <b>ouverts</b> (double barre dans le tableau).</li>
+<li>Je vérifie que les solutions ne sont pas des valeurs interdites.</li>
+<li>Avec √ : je ne mets au carré que si les deux côtés sont ≥ 0 ; je vérifie ensuite les solutions.</li>
+</ol></div>
+
+<!-- ======================= CHAPITRE 4 ======================= -->
+<h2 class="chap c4" id="ch4">Chapitre 4 – Fonctions : domaine, parité, limites, continuité, dérivées</h2>
+
+<div class="box prop"><div class="t">Code couleur du chapitre 4</div>
+<span class="tag t-dom">Domaine</span><span class="tag t-par">Parité</span><span class="tag t-lim">Limites</span><span class="tag t-con">Continuité / dérivabilité</span><span class="tag t-der">Dérivées</span><span class="tag t-var">Variations</span><span class="tag t-ln">ln / exp</span>
+<p>Ordre d'une étude de fonction : <span class="tag t-dom">1 Domaine</span> → <span class="tag t-par">2 Parité</span> → <span class="tag t-lim">3 Limites</span> → <span class="tag t-der">4 Dérivée</span> → <span class="tag t-var">5 Tableau</span> → courbe.</p></div>
+
+<h3 class="sec-dom" id="m-dom"><span class="tag t-dom">4.1</span> Domaine de définition</h3>
+<div class="box prop sec-dom" style="background:#e8f0ff"><div class="t" style="color:#2563eb">Définition <span class="b k">À SAVOIR</span></div>
+<p>D_f = ensemble des x pour lesquels f(x) se calcule. Ensemble image f(D_f) = toutes les valeurs prises. Courbe C_f = points (x, f(x)).</p></div>
+<table>
+<tr><th style="background:#2563eb">Je vois dans f(x)</th><th style="background:#2563eb">Condition sur x</th></tr>
+<tr><td>1 / u(x) (fraction)</td><td><b>u(x) ≠ 0</b></td></tr>
+<tr><td>√u(x)</td><td><b>u(x) ≥ 0</b></td></tr>
+<tr><td>1 / √u(x)</td><td><b>u(x) &gt; 0</b> (≥ pour la racine, ≠ 0 pour la fraction)</td></tr>
+<tr><td>ln u(x)</td><td><b>u(x) &gt; 0</b></td></tr>
+<tr><td>tan u(x)</td><td><b>cos u(x) ≠ 0</b>, c'est-à-dire u(x) ≠ π/2 + kπ</td></tr>
+<tr><td>arcsin u(x), arccos u(x)</td><td><b>−1 ≤ u(x) ≤ 1</b></td></tr>
+<tr><td>x^α avec α réel non entier</td><td>x &gt; 0</td></tr>
+<tr><td>polynôme, e^u, sin u, cos u, arctan u</td><td>aucune condition (ℝ)</td></tr>
+</table>
+<div class="box meth sec-dom" style="background:#e8f0ff;border-color:#2563eb"><div class="t" style="color:#2563eb">Méthode – domaine</div>
+<ol class="steps" style="--c:#2563eb">
+<li>Je <b>repère tous les endroits « dangereux »</b> dans la formule : fraction, √, ln, tan, arcsin/arccos.</li>
+<li>Pour chacun j'écris la <b>condition</b> (tableau ci-dessus).</li>
+<li>Je résous chaque condition (degré 1, degré 2, tableau de signes : chap. 3).</li>
+<li>Je prends l'<b>intersection</b> de toutes les conditions (elles doivent être vraies en même temps).</li>
+<li>Pour une composée f∘g : x ∈ D_g <b>et</b> g(x) ∈ D_f.</li>
+<li>J'écris D_f sous forme d'intervalles : « ∖ » pour retirer des points, ∪ pour réunir.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemples</div>
+<p>f(x) = 1/(2x − 3) : 2x − 3 ≠ 0 ⇒ D = ℝ ∖ {3/2}.</p>
+<p>f(x) = √(x + 3) : x + 3 ≥ 0 ⇒ D = [−3 ; +∞[. Image : [0 ; +∞[.</p>
+<p>f(x) = (2x − 7)/(x² + 2x − 3) : x²+2x−3 = (x−1)(x+3) ≠ 0 ⇒ D = ℝ ∖ {−3 ; 1}.</p>
+<p>f(x) = √(x² − 1) : x² − 1 ≥ 0 ⇒ D = ]−∞ ; −1] ∪ [1 ; +∞[ (le poly écrit « ]−∞ ; 1] » : erreur).</p>
+<p>f(x) = ln(1 − x²) : 1 − x² &gt; 0 ⇒ D = ]−1 ; 1[.</p></div>
+
+<h3 class="sec-par" id="m-par"><span class="tag t-par">4.2</span> Parité et périodicité</h3>
+<svg viewBox="0 0 640 160" role="img" aria-label="Paire, impaire, périodique">
+<text x="8" y="14" font-weight="bold" fill="#7b3fe4">PAIRE : symétrique / axe (Oy)</text>
+<line x1="10" y1="100" x2="190" y2="100" stroke="#333"/><line x1="100" y1="22" x2="100" y2="150" stroke="#333"/>
+<path d="M 40 20 Q 100 160 160 20" fill="none" stroke="#7b3fe4" stroke-width="3"/>
+<circle cx="70" cy="72.5" r="5" fill="#d62839"/><circle cx="130" cy="72.5" r="5" fill="#d62839"/>
+<line x1="70" y1="72.5" x2="130" y2="72.5" stroke="#d62839" stroke-dasharray="4 3"/>
+<text x="30" y="138">f(−x) = f(x)</text>
+<text x="226" y="14" font-weight="bold" fill="#e0720b">IMPAIRE : symétrique / O</text>
+<line x1="230" y1="75" x2="410" y2="75" stroke="#333"/><line x1="320" y1="22" x2="320" y2="150" stroke="#333"/>
+<path d="M 260 120 C 300 130 340 20 380 30" fill="none" stroke="#e0720b" stroke-width="3"/>
+<circle cx="283.9" cy="113.4" r="5" fill="#d62839"/><circle cx="356.1" cy="36.6" r="5" fill="#d62839"/>
+<line x1="283.9" y1="113.4" x2="356.1" y2="36.6" stroke="#d62839" stroke-dasharray="4 3"/>
+<circle cx="320" cy="75" r="4" fill="#000"/>
+<text x="250" y="148">f(−x) = −f(x)</text>
+<text x="446" y="14" font-weight="bold" fill="#1a9e4b">PÉRIODIQUE (période T)</text>
+<line x1="440" y1="75" x2="630" y2="75" stroke="#333"/>
+<path d="M 450 75 C 468 15, 492 15, 510 75 S 552 135, 570 75 S 612 15, 630 75" fill="none" stroke="#1a9e4b" stroke-width="3"/>
+<line x1="450" y1="152" x2="570" y2="152" stroke="#d62839" stroke-width="3"/>
+<text x="490" y="146" fill="#d62839" font-weight="bold">T</text>
+<text x="450" y="166">f(x + T) = f(x)</text>
+</svg>
+<div class="box prop" style="border-color:#7b3fe4;background:#f0e9ff"><div class="t" style="color:#7b3fe4">Définitions <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>Paire</b> : pour tout x ∈ D, −x ∈ D <b>et</b> <span class="f">f(−x) = f(x)</span>. Courbe symétrique par rapport à l'<b>axe (Oy)</b>.</li>
+<li><b>Impaire</b> : pour tout x ∈ D, −x ∈ D <b>et</b> <span class="f">f(−x) = −f(x)</span> (le poly écrit f(−x) = f(x) par erreur). Courbe symétrique par rapport à l'<b>origine O</b>.</li>
+<li><b>T-périodique</b> : x + T ∈ D <b>et</b> <span class="f">f(x + T) = f(x)</span>. Courbe <b>translatée</b> de kT.</li>
+</ul></div>
+<div class="box meth" style="border-color:#7b3fe4;background:#f0e9ff"><div class="t" style="color:#7b3fe4">Méthode – parité</div>
+<ol class="steps">
+<li>Je vérifie que <b>D est symétrique</b> par rapport à 0 : x ∈ D ⇒ −x ∈ D. Si non (ln x, √x, domaine [0 ; …[) : ni paire ni impaire.</li>
+<li>Je calcule f(−x) en remplaçant <b>CHAQUE</b> x par (−x) <b>entre parenthèses</b>.</li>
+<li>Je simplifie : (−x)² = x² ; (−x)³ = −x³ ; sin(−x) = −sin x ; cos(−x) = cos x ; e^(−1/(−x)²) = e^(−1/x²).</li>
+<li>Je compare avec f(x). Égal ⇒ paire. Égal à −f(x) ⇒ impaire. Aucun des deux ⇒ ni l'une ni l'autre.</li>
+</ol></div>
+<table>
+<tr><th style="background:#7b3fe4">Fonctions de référence</th><th style="background:#7b3fe4">Parité</th></tr>
+<tr><td>x², x⁴, cos x, |x|, constante</td><td>paires</td></tr>
+<tr><td>x, x³, 1/x, sin x, tan x, arctan, arcsin, sh</td><td>impaires</td></tr>
+<tr><td>eˣ, ln x, √x, x + 1…</td><td>ni l'une ni l'autre</td></tr>
+</table>
+<div class="box prop" style="border-color:#7b3fe4;background:#f0e9ff"><div class="t" style="color:#7b3fe4">Combinaisons <span class="b k">À SAVOIR</span></div>
+<p>paire × paire = paire ; impaire × impaire = <b>paire</b> ; paire × impaire = <b>impaire</b> ; somme de deux paires = paire ; somme de deux impaires = impaire. Fonction de x² (comme e^(−1/x²)) = paire.</p></div>
+<div class="box meth" style="border-color:#7b3fe4;background:#f0e9ff"><div class="t" style="color:#7b3fe4">Domaine d'étude + transformation géométrique</div>
+<table>
+<tr><th style="background:#7b3fe4">Si f est…</th><th style="background:#7b3fe4">Domaine d'étude D_e</th><th style="background:#7b3fe4">Pour obtenir la courbe complète</th></tr>
+<tr><td><b>Paire</b></td><td>D_f ∩ [0 ; +∞[</td><td><b>symétrie d'axe (Oy)</b></td></tr>
+<tr><td><b>Impaire</b></td><td>D_f ∩ [0 ; +∞[</td><td><b>symétrie centrale de centre O</b></td></tr>
+<tr><td><b>T-périodique</b></td><td>D_f ∩ [0 ; T[ ou [−T/2 ; T/2[</td><td><b>translations de vecteur kT·i⃗</b> (k ∈ ℤ)</td></tr>
+<tr><td>périodique <b>et</b> paire</td><td>D_f ∩ [0 ; T/2]</td><td>symétrie d'axe (Oy), puis translations</td></tr>
+</table>
+<p>Exemple : f(x) = e^(−1/x²). D = ℝ*, f(−x) = f(x) ⇒ paire. D_e = ]0 ; +∞[. Transformation : symétrie par rapport à l'axe (Oy).</p></div>
+<div class="box prop" style="border-color:#7b3fe4;background:#f0e9ff"><div class="t" style="color:#7b3fe4">Périodes <span class="b k">À SAVOIR</span></div>
+<p>sin(ax), cos(ax) : période <b>2π/|a|</b>. tan(ax) : période <b>π/|a|</b>. cos(2x) : π. Somme de fonctions périodiques : période commune (plus petit multiple commun).</p></div>
+
+<h3 class="sec-lim" id="m-lim"><span class="tag t-lim">4.3</span> Limites</h3>
+<div class="box prop" style="border-color:#d62839;background:#ffebea"><div class="t">Résultat possible d'un calcul de limite</div>
+<p>(1) un nombre ℓ ou ±∞ ; (2) pas de limite (sin x en +∞) ; (3) <b>forme indéterminée</b> : 0/0 ; ∞/∞ ; ∞ × 0 ; ∞ − ∞ ; 1^∞ ; 0⁰ ; ∞⁰.</p></div>
+<div class="flow">
+<div class="nd" style="border-color:#d62839">1. Je remplace x par la valeur</div><div class="ar">→</div>
+<div class="nd" style="border-color:#1a9e4b">résultat clair ? FINI</div><div class="ar">sinon →</div>
+<div class="nd" style="border-color:#d62839">2. Forme indéterminée ?</div><div class="ar">→</div>
+<div class="nd" style="border-color:#e0720b">3. Je choisis l'outil (tableau)</div>
+</div>
+<div class="box prop" style="border-color:#d62839;background:#ffebea"><div class="t">Opérations sur ±∞ et 0 (cas NON indéterminés) <span class="b k">À SAVOIR</span></div>
+<table>
+<tr><td>+∞ + k = +∞</td><td>+∞ + ∞ = +∞</td><td>−∞ − ∞ = −∞</td></tr>
+<tr><td>k × (+∞) = +∞ si k &gt; 0 ; −∞ si k &lt; 0</td><td>(+∞)(+∞) = +∞</td><td>(+∞)(−∞) = −∞</td></tr>
+<tr><td>k / ±∞ = 0</td><td>k/0⁺ = +∞ si k &gt; 0 ; −∞ si k &lt; 0</td><td>k/0⁻ = −∞ si k &gt; 0 ; +∞ si k &lt; 0</td></tr>
+<tr><td>1/x : en 0⁺ → +∞ ; en 0⁻ → −∞</td><td>e^(+∞) = +∞ ; e^(−∞) = 0</td><td>ln(+∞) = +∞ ; ln(0⁺) = −∞</td></tr>
+</table>
+<p>0⁺ : « 0 en restant positif » ; 0⁻ : « 0 en restant négatif ». Pour k/0 je regarde le <b>signe</b> du dénominateur près de la valeur (tableau de signes).</p></div>
+<table>
+<tr><th style="background:#d62839">Situation</th><th style="background:#d62839">Outil (je choisis…)</th></tr>
+<tr><td>Polynôme en ±∞</td><td><b>Terme de plus haut degré</b></td></tr>
+<tr><td>Polynôme en 0</td><td>Terme de plus bas degré</td></tr>
+<tr><td>Fraction rationnelle en ±∞ (∞/∞)</td><td><b>Haut degré / haut degré</b>, puis simplifier</td></tr>
+<tr><td>Fraction rationnelle en 0 (0/0)</td><td><b>Bas degré / bas degré</b></td></tr>
+<tr><td>Fraction rationnelle en a ≠ 0 (0/0)</td><td><b>Factoriser (x−a)</b> en haut et en bas, simplifier</td></tr>
+<tr><td>Fraction avec numérateur ≠ 0 et dénominateur → 0</td><td>Signe du dénominateur (0⁺ ou 0⁻)</td></tr>
+<tr><td>∞ − ∞ avec des √</td><td><b>Quantité conjuguée</b> (× (√A+√B) en haut et en bas) <span class="b z">BONUS</span></td></tr>
+<tr><td>sin, cos, tan en 0 (0/0)</td><td>Limites usuelles (ci-dessous)</td></tr>
+<tr><td>Puissance de x × eˣ, ln x × puissance</td><td><b>Croissances comparées</b></td></tr>
+<tr><td>sin x / x ou cos x / x en ±∞</td><td>Encadrement : |sin x| ≤ 1 ⇒ → 0</td></tr>
+<tr><td>f(u(x)) composée</td><td>lim u(x) = L, puis lim f en L</td></tr>
+<tr><td>Expression qui se transforme en une limite usuelle</td><td><b>Changement de variable</b> X = (ce qui tend vers 0 ou ∞)</td></tr>
+<tr><td>u(x)^v(x) (1^∞, 0⁰, ∞⁰)</td><td>Écrire <b>e^(v ln u)</b></td></tr>
+</table>
+<div class="box prop" style="border-color:#d62839;background:#ffebea"><div class="t">Limites usuelles <span class="b k">À SAVOIR PAR CŒUR</span> (pas données)</div>
+<div class="grid2">
+<div>
+<p><b>Trigo en 0</b></p>
+<ul><li>sin x / x → <b>1</b></li><li>tan x / x → <b>1</b></li><li>(1 − cos x)/x² → <b>1/2</b> ; (cos x − 1)/x² → −1/2</li><li>sin x / x en ±∞ → 0 ; cos x / x → 0</li></ul>
+<p><b>ln et exp en 0</b></p>
+<ul><li>ln(1 + x)/x → <b>1</b></li><li>(eˣ − 1)/x → <b>1</b></li></ul>
+<p>Astuce : ce sont des <b>nombres dérivés</b> (f(x)−f(0))/x : sin'(0)=1, tan'(0)=1, (eˣ)'(0)=1, ln'(1)=1.</p>
+</div>
+<div>
+<p><b>Croissances comparées</b></p>
+<ul><li>eˣ / xⁿ → +∞ (x → +∞)</li><li>xⁿ eˣ → <b>0</b> (x → −∞)</li><li>ln x / xⁿ → <b>0</b> (x → +∞)</li><li>xⁿ ln x → <b>0</b> (x → 0⁺)</li><li>ln x → +∞ en +∞ ; −∞ en 0⁺</li><li>eˣ → +∞ en +∞ ; 0 en −∞</li></ul>
+</div></div></div>
+<div class="bar" style="background:#d62839">PODIUM en +∞ : eˣ l'emporte sur xⁿ</div>
+<div class="bar" style="background:#e0720b;width:75%">… qui l'emporte sur ln x</div>
+<div class="bar" style="background:#1a9e4b;width:50%">« entre une puissance de x et un logarithme, c'est la puissance qui gagne »</div>
+<div class="box meth" style="border-color:#d62839;background:#ffebea"><div class="t">Méthode – calculer une limite</div>
+<ol class="steps">
+<li>Je remplace x par la valeur. Je regarde si la forme est <b>déterminée</b> (tableau des opérations).</li>
+<li>Sinon je <b>nomme la forme indéterminée</b> (0/0, ∞/∞…).</li>
+<li>Je choisis l'outil dans le tableau ci-dessus.</li>
+<li>J'écris la <b>chaîne d'égalités</b> « lim … = lim … = … ».</li>
+<li>Je conclus par la valeur (ou ±∞) en précisant le côté (0⁺/0⁻) si besoin.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemples (outil indiqué à chaque fois)</div>
+<ul>
+<li>lim_{x→−∞} x³ − 2x + 7 : <b>plus haut degré</b> = lim x³ = −∞.</li>
+<li>lim_{x→+∞} (3x²+x−1)/(2x²+1) : <b>haut/haut</b> = 3x²/2x² = <b>3/2</b>.</li>
+<li>lim_{x→0⁺} (7x²+3x)/(x³+x²) : <b>bas/bas</b> = 3x/x² = 3/x = <b>+∞</b>.</li>
+<li>lim_{x→2} (x²−4)/(x−2) : <b>factoriser</b> (x−2)(x+2)/(x−2) = x+2 → <b>4</b>.</li>
+<li>lim_{x→+∞} √(x²+x) − x : <b>conjugué</b> = x/(√(x²+x)+x) = 1/(√(1+1/x)+1) → <b>1/2</b>.</li>
+<li>lim_{x→0} (1−cos x)/tan x : = [(1−cos x)/x²] × x × [x/tan x] → ½ × 0 × 1 = <b>0</b>.</li>
+<li>lim_{x→0} sin(3x)/x : <b>X = 3x</b> ⇒ 3·sin(X)/X → <b>3</b>.</li>
+<li>lim_{x→−∞} x²eˣ : <b>croissance comparée</b> = <b>0</b>.</li>
+<li>lim_{x→+∞} eˣ − x² : factoriser eˣ(1 − x²/eˣ) → <b>+∞</b> (car x²/eˣ → 0).</li>
+<li>lim_{x→+∞} ln x / x² = <b>0</b> ; lim_{x→0⁺} x ln x = <b>0</b>.</li>
+<li>lim_{x→1⁺} (x²−1) ln(x−1) : (x−1)(x+1) ln(x−1), <b>X = x−1 → 0⁺</b> : X ln X → 0, (x+1) → 2 ⇒ <b>0</b>.</li>
+<li>lim_{x→0⁺} e^(−1/x)/x : <b>X = 1/x → +∞</b> ⇒ X e^(−X) = X/e^X → <b>0</b>.</li>
+</ul></div>
+<div class="box prop" style="border-color:#d62839;background:#ffebea"><div class="t">Asymptotes</div>
+<ul>
+<li>lim_{x→±∞} f(x) = ℓ (nombre) ⇒ <b>asymptote horizontale y = ℓ</b>.</li>
+<li>lim_{x→a} f(x) = ±∞ ⇒ <b>asymptote verticale x = a</b>.</li>
+</ul></div>
+
+<h3 class="sec-con" id="m-con"><span class="tag t-con">4.4</span> Continuité</h3>
+<svg viewBox="0 0 640 160" role="img" aria-label="Continuité, saut, TVI">
+<text x="10" y="14" font-weight="bold" fill="#1a9e4b">CONTINUE : trait sans levé de crayon</text>
+<line x1="10" y1="140" x2="200" y2="140" stroke="#333"/>
+<path d="M 15 110 C 60 20, 110 140, 185 40" fill="none" stroke="#1a9e4b" stroke-width="3"/>
+<text x="224" y="14" font-weight="bold" fill="#d62839">NON continue en 0 (saut)</text>
+<line x1="230" y1="140" x2="420" y2="140" stroke="#333"/><line x1="325" y1="20" x2="325" y2="145" stroke="#999" stroke-dasharray="4 3"/>
+<line x1="235" y1="120" x2="325" y2="120" stroke="#d62839" stroke-width="3"/><circle cx="325" cy="120" r="5" fill="#fff" stroke="#d62839" stroke-width="3"/>
+<line x1="325" y1="40" x2="415" y2="40" stroke="#d62839" stroke-width="3"/><circle cx="325" cy="40" r="5" fill="#d62839"/>
+<text x="238" y="112">lim gauche = 0</text><text x="335" y="32">lim droite = f(0) = 1</text>
+<text x="446" y="14" font-weight="bold" fill="#2563eb">TVI : toute valeur intermédiaire</text>
+<line x1="440" y1="140" x2="630" y2="140" stroke="#333"/>
+<path d="M 455 125 C 510 130, 560 20, 625 35" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="455" y1="80" x2="625" y2="80" stroke="#e0720b" stroke-dasharray="5 4" stroke-width="2"/>
+<circle cx="533" cy="80" r="5" fill="#d62839"/><line x1="533" y1="80" x2="533" y2="140" stroke="#d62839" stroke-dasharray="4 3"/>
+<text x="458" y="74" fill="#e0720b" font-weight="bold">d</text><text x="528" y="154" fill="#d62839" font-weight="bold">c</text>
+<text x="458" y="152">f(a)</text><text x="590" y="28">f(b)</text>
+</svg>
+<div class="box prop" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Continuité <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>f continue en x₀</b> ⇔ <span class="f">lim_{x→x₀} f(x) = f(x₀)</span> (limite à gauche = limite à droite = valeur).</li>
+<li>Les fonctions usuelles (polynômes, 1/x, √, ln, exp, sin, cos, tan…) sont continues <b>là où elles sont définies</b>. Somme, produit, quotient (dénominateur ≠ 0), composée de fonctions continues sont continues.</li>
+<li>Contre-exemples : fonction de Heaviside en 0 ; partie entière aux entiers.</li>
+<li><b>TVI</b> : f continue sur un intervalle I ⇒ f(I) est un intervalle. Si f(a) &lt; d &lt; f(b), il existe c ∈ [a ; b] avec f(c) = d.</li>
+<li><b>Bolzano</b> : f continue sur [a ; b] et <b>f(a)·f(b) &lt; 0</b> ⇒ il existe c ∈ ]a ; b[ avec <b>f(c) = 0</b>.</li>
+<li><b>Prolongement par continuité</b> : si lim_{x→a} f(x) = ℓ existe, on pose f(a) = ℓ.</li>
+</ul></div>
+<div class="box meth" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Méthode – continuité en x₀ (fonction définie par morceaux ou avec valeur imposée)</div>
+<ol class="steps">
+<li>Je calcule la <b>limite à gauche</b> : lim_{x→x₀⁻} (avec la formule de gauche).</li>
+<li>Je calcule la <b>limite à droite</b> : lim_{x→x₀⁺} (avec la formule de droite).</li>
+<li>Je calcule <b>f(x₀)</b> (valeur donnée).</li>
+<li>Les trois sont égaux ⇒ continue. Sinon ⇒ non continue.</li>
+<li>Pour trouver un paramètre a rendant f continue : j'écris « lim gauche = lim droite = f(x₀) » et je résous.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>f(x) = x² + 2 si x &lt; 1 ; f(1) = 3 ; f(x) = 3x si x &gt; 1. Gauche : 1 + 2 = 3. Droite : 3. f(1) = 3. ⇒ <b>continue en 1</b>.</p></div>
+
+<div class="box meth" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Méthode – nombre de solutions de f(x) = k, TVI</div>
+<ol class="steps">
+<li>Je fais le <b>tableau de variations</b> de f.</li>
+<li>Sur chaque intervalle où f est <b>continue et strictement monotone</b>, f prend <b>chaque valeur de f(I) exactement une fois</b>.</li>
+<li>Pour chaque intervalle : k est-il entre les valeurs aux bornes (ou limites) ? Oui ⇒ <b>1 solution</b> ; non ⇒ 0.</li>
+<li>Je somme sur les intervalles. Je justifie par « f est continue et strictement monotone sur … donc d'après le TVI… ».</li>
+</ol></div>
+<div class="box meth" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Méthode – dichotomie (valeur approchée de f(c) = 0)</div>
+<ol class="steps">
+<li>Départ : [a₀ ; b₀] avec f(a₀)·f(b₀) &lt; 0.</li>
+<li>Je calcule f au <b>milieu</b> m = (aₙ+bₙ)/2.</li>
+<li>Si f(aₙ)·f(m) &lt; 0 : nouvel intervalle [aₙ ; m]. Sinon : [m ; bₙ].</li>
+<li>Je répète. La longueur de l'intervalle est divisée par 2 à chaque étape : <b>(b−a)/2ⁿ</b>.</li>
+</ol></div>
+
+<h3 class="sec-con"><span class="tag t-con">4.5</span> Dérivabilité (taux d'accroissement, tangente)</h3>
+<svg viewBox="0 0 260 150" width="520" role="img" aria-label="Sécante vers tangente">
+<line x1="10" y1="140" x2="250" y2="140" stroke="#333"/>
+<path d="M 20 130 Q 120 0 220 110" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="45" y1="83.1" x2="150" y2="47.4" stroke="#1a9e4b" stroke-width="3"/>
+<line x1="60" y1="73.2" x2="150" y2="53.4" stroke="#e0720b" stroke-width="2.5"/>
+<line x1="60" y1="63.6" x2="185" y2="66.1" stroke="#999" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="100" cy="64.4" r="5" fill="#d62839"/><circle cx="120" cy="60" r="4" fill="#e0720b"/><circle cx="160" cy="65.6" r="4" fill="#999"/>
+<text x="62" y="58" fill="#d62839" font-weight="bold">M₀(x₀, f(x₀))</text>
+<text x="108" y="52" fill="#e0720b">M</text><text x="162" y="82" fill="#777">M plus loin</text>
+<text x="8" y="14" fill="#1a9e4b" font-weight="bold">tangente = position limite des sécantes</text>
+<text x="8" y="28" fill="#e0720b">pente sécante = taux d'accroissement</text>
+</svg>
+<div class="box prop" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Dérivabilité <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>Taux d'accroissement</b> : <span class="f"><span class="fr"><span>f(x) − f(x₀)</span><span>x − x₀</span></span></span> = pente de la sécante (M₀M).</li>
+<li><b>f dérivable en x₀</b> ⇔ ce taux a une <b>limite réelle</b> quand x → x₀. Cette limite = <b>nombre dérivé f'(x₀)</b>.</li>
+<li>Dérivable ⇔ dérivable à gauche <b>et</b> à droite avec <b>f'_g(x₀) = f'_d(x₀)</b>.</li>
+<li><b>Dérivable en x₀ ⇒ continue en x₀</b>. <b>Réciproque fausse</b> (|x| continue mais pas dérivable en 0). Contraposée : non continue ⇒ non dérivable.</li>
+<li>f dérivable en x₀ ⇔ C_f a une tangente en x₀ (non verticale), de pente f'(x₀).</li>
+<li><b>Tangente</b> : <span class="f">y = f'(x₀)(x − x₀) + f(x₀)</span>.</li>
+<li>Taux → ±∞ : <b>tangente verticale</b>, non dérivable. Gauche ≠ droite : <b>point anguleux</b>, non dérivable.</li>
+<li>Dérivée seconde f'' = (f')' ; physique : position → vitesse → accélération.</li>
+</ul></div>
+<svg viewBox="0 0 440 140" width="620" role="img" aria-label="Point anguleux et tangente verticale">
+<text x="8" y="14" font-weight="bold" fill="#d62839">|x| en 0 : point anguleux</text>
+<line x1="10" y1="100" x2="210" y2="100" stroke="#333"/><line x1="110" y1="20" x2="110" y2="130" stroke="#333"/>
+<path d="M 30 30 L 110 100 L 190 30" fill="none" stroke="#d62839" stroke-width="3"/>
+<text x="20" y="125">f'_g(0) = −1</text><text x="125" y="125">f'_d(0) = +1</text>
+<text x="238" y="14" font-weight="bold" fill="#e0720b">√x en 0 : tangente verticale</text>
+<line x1="230" y1="100" x2="430" y2="100" stroke="#333"/><line x1="290" y1="20" x2="290" y2="130" stroke="#333"/>
+<path d="M 290 100 C 290 70, 310 52, 340 46 S 395 38 420 36" fill="none" stroke="#e0720b" stroke-width="3"/>
+<text x="300" y="125">taux = 1/√x → +∞</text>
+</svg>
+<div class="box meth" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Méthode – dérivabilité en x₀</div>
+<ol class="steps">
+<li>Je vérifie d'abord la <b>continuité</b> en x₀ (sinon, non dérivable).</li>
+<li>J'écris le <b>taux d'accroissement</b> (f(x) − f(x₀))/(x − x₀) avec la bonne formule (à gauche : x &lt; x₀ ; à droite : x &gt; x₀).</li>
+<li>Je <b>simplifie</b> (factoriser (x − x₀) au numérateur, ou changement de variable pour croissance comparée).</li>
+<li>Je calcule la limite à gauche et à droite.</li>
+<li>Deux limites <b>réelles et égales</b> ⇒ dérivable, f'(x₀) = cette valeur. Réelles mais différentes ⇒ <b>point anguleux</b>. Infinie ⇒ <b>tangente verticale</b>.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemple</div>
+<p>f(x) = x²+2 si x &lt; 1 ; f(1)=3 ; f(x) = 3x si x &gt; 1. Gauche : (x²+2−3)/(x−1) = (x²−1)/(x−1) = x+1 → <b>2</b>. Droite : (3x−3)/(x−1) = <b>3</b>. 2 ≠ 3 ⇒ <b>non dérivable en 1</b> (point anguleux).</p></div>
+<div class="box prop" style="border-color:#e0720b;background:#fff0e0"><div class="t" style="color:#e0720b">Où les fonctions usuelles sont dérivables</div>
+<p>polynômes, eˣ, sin, cos : sur ℝ. 1/x : ℝ*. ln : ]0 ; +∞[. √x : ]0 ; +∞[ (pas en 0). tan : sauf π/2 + kπ. |x| : sauf en 0.</p></div>
+
+<h3 class="sec-der" id="m-der"><span class="tag t-der">4.6</span> Dérivées : formules et règles</h3>
+<table>
+<tr><th style="background:#1a9e4b">f(x)</th><th style="background:#1a9e4b">f'(x)</th><th style="background:#1a9e4b">f(x)</th><th style="background:#1a9e4b">f'(x)</th></tr>
+<tr><td>k (constante)</td><td>0</td><td>sin x</td><td>cos x</td></tr>
+<tr><td>x</td><td>1</td><td>cos x</td><td>−sin x</td></tr>
+<tr><td>xⁿ (n ∈ ℤ)</td><td>n x^(n−1)</td><td>tan x</td><td>1 + tan²x = 1/cos²x</td></tr>
+<tr><td>1/x</td><td>−1/x²</td><td>arcsin x</td><td>1/√(1−x²)</td></tr>
+<tr><td>√x</td><td>1/(2√x)</td><td>arccos x</td><td>−1/√(1−x²)</td></tr>
+<tr><td>eˣ</td><td>eˣ</td><td>arctan x</td><td>1/(1+x²)</td></tr>
+<tr><td>ln x</td><td>1/x</td><td>aˣ = e^(x ln a)</td><td>ln a · aˣ</td></tr>
+<tr><td>x^α</td><td>α x^(α−1)</td><td>log x = ln x/ln 10</td><td>1/(x ln 10)</td></tr>
+</table>
+<div class="box prop" style="border-color:#1a9e4b;background:#e6f8ed"><div class="t" style="color:#137a39">Hyperboliques (formulaire du poly) <span class="b k">À SAVOIR</span></div>
+<p>ch x = (eˣ + e⁻ˣ)/2 ; sh x = (eˣ − e⁻ˣ)/2 ; ch²x − sh²x = 1 ; ch(−x) = ch x (paire) ; sh(−x) = −sh x (impaire) ; (ch x)' = sh x ; (sh x)' = ch x ; ch(a+b) = ch a ch b + sh a sh b ; sh(a+b) = sh a ch b + ch a sh b. argsh x = ln(x + √(x²+1)), dérivée 1/√(x²+1) ; argch x = ln(x + √(x²−1)), dérivée 1/√(x²−1).</p></div>
+<div class="box meth" style="border-color:#1a9e4b;background:#e6f8ed"><div class="t" style="color:#137a39">Méthode – quelle règle ? Je regarde la <u>forme de la fonction</u></div>
+<table>
+<tr><th style="background:#1a9e4b">Je vois…</th><th style="background:#1a9e4b">J'applique</th></tr>
+<tr><td>Somme / différence u ± v</td><td><b>u' ± v'</b> (terme par terme) ; (a·u)' = a·u'</td></tr>
+<tr><td>Produit u × v</td><td><b>u'v + uv'</b></td></tr>
+<tr><td>Quotient u / v</td><td><span class="f"><span class="fr"><span>u'v − uv'</span><span>v²</span></span></span></td></tr>
+<tr><td>Inverse 1 / u</td><td><span class="f">−u' / u²</span></td></tr>
+<tr><td>Fonction de fonction g(u(x))</td><td><b>u' × g'(u)</b> : <span class="f">(g∘u)' = (g'∘u)·u'</span></td></tr>
+</table>
+<p><b>Cas de composée à connaître</b> :</p>
+<ul>
+<li><span class="f">(e^u)' = u' e^u</span> ; (e^(ax)) ' = a e^(ax)</li>
+<li><span class="f">(ln u)' = u' / u</span></li>
+<li><span class="f">(uⁿ)' = n u' u^(n−1)</span> ; (√u)' = u'/(2√u)</li>
+<li><span class="f">(sin u)' = u' cos u</span> ; <span class="f">(cos u)' = −u' sin u</span> ; (sin(ax+b))' = a cos(ax+b)</li>
+<li>(arctan u)' = u'/(1+u²) ; (arcsin u)' = u'/√(1−u²) ; (arccos u)' = −u'/√(1−u²)</li>
+<li>u^v : écrire e^(v ln u) puis dériver.</li>
+</ul>
+<ol class="steps">
+<li>J'écris la fonction avec des <b>u, v, g</b> (je repère l'opération qui est en <b>dernier</b> dans le calcul de f(x) : c'est elle qui donne la règle).</li>
+<li>Je calcule <b>u'</b> et <b>v'</b> à part.</li>
+<li>J'applique la formule en remplaçant.</li>
+<li>Je <b>factorise</b> (facteur commun eˣ, parenthèse…) pour pouvoir étudier le signe.</li>
+</ol></div>
+<div class="box ex"><div class="t">Exemples</div>
+<p>f(x) = (x+1) e^(x²+2x) : produit u = x+1, v = e^(w) avec w = x²+2x. v' = (2x+2)e^w. f' = e^w + (x+1)(2x+2)e^w = <b>e^(x²+2x) [1 + 2(x+1)²]</b>.</p>
+<p>g(x) = eˣ/x : u = eˣ, v = x. g' = (eˣ·x − eˣ·1)/x² = <b>eˣ(x−1)/x²</b>.</p>
+<p>h(x) = e^(cos x) : composée, h' = <b>−sin x · e^(cos x)</b>.</p>
+<p>x sin x : (sin x + x cos x) ; dérivée seconde : 2 cos x − x sin x.</p>
+<p>f(x) = 2x³ − 5x² + 4 : f' = 6x² − 10x ; f'' = 12x − 10 ; f''' = 12 ; f⁽ⁿ⁾ = 0 pour n ≥ 4.</p></div>
+
+<h3 class="sec-var" id="m-var"><span class="tag t-var">4.7</span> Variations, extremum, tableau</h3>
+<svg viewBox="0 0 290 190" width="560" role="img" aria-label="Extremums et inflexion">
+<line x1="10" y1="170" x2="280" y2="170" stroke="#333"/>
+<path d="M 20 120 C 50 30, 80 25, 100 40 C 120 55, 140 120, 170 120 C 200 120, 230 40, 260 30" fill="none" stroke="#0f8b8d" stroke-width="3.5"/>
+<line x1="55" y1="33.5" x2="115" y2="33.5" stroke="#1a9e4b" stroke-dasharray="4 3" stroke-width="2"/>
+<line x1="145" y1="120" x2="205" y2="120" stroke="#d62839" stroke-dasharray="4 3" stroke-width="2"/>
+<line x1="111" y1="53" x2="151" y2="117.4" stroke="#e0720b" stroke-width="2"/>
+<circle cx="83.3" cy="33.5" r="6" fill="#1a9e4b"/><circle cx="170" cy="120" r="6" fill="#d62839"/><circle cx="131.25" cy="85.6" r="6" fill="#e0720b"/>
+<line x1="83.3" y1="12" x2="83.3" y2="170" stroke="#999" stroke-dasharray="3 3"/><line x1="170" y1="12" x2="170" y2="170" stroke="#999" stroke-dasharray="3 3"/>
+<text x="20" y="12" fill="#137a39" font-weight="bold">f' &gt; 0 ↗</text><text x="108" y="12" fill="#d62839" font-weight="bold">f' &lt; 0 ↘</text><text x="205" y="12" fill="#137a39" font-weight="bold">f' &gt; 0 ↗</text>
+<text x="20" y="186" fill="#1a9e4b" font-weight="bold">MAX : f' passe de + à −</text>
+<text x="140" y="140" fill="#d62839" font-weight="bold">MIN : f' de − à +</text>
+<text x="146" y="75" fill="#e0720b" font-weight="bold">inflexion</text>
+</svg>
+<div class="box prop" style="border-color:#0f8b8d;background:#e0f5f5"><div class="t" style="color:#0f8b8d">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li><b>f' &gt; 0</b> sur I ⇒ f <b>strictement croissante</b> (↗) ; <b>f' &lt; 0</b> ⇒ strictement décroissante (↘) ; f' = 0 ⇒ constante. (Précisément : f croissante ⇔ f' ≥ 0.)</li>
+<li>f admet un extremum local en x₀ ⇒ <b>f'(x₀) = 0</b> (f dérivable, I ouvert).</li>
+<li>f' s'annule en x₀ <b>en changeant de signe</b> ⇒ <b>extremum local</b> (+ → − : maximum ; − → + : minimum).</li>
+<li>f' s'annule en x₀ <b>sans changer de signe</b> ⇒ pas d'extremum (point d'inflexion à tangente horizontale).</li>
+<li>f(x₀) = valeur de l'extremum (je la calcule avec f, pas avec f').</li>
+</ul></div>
+<div class="box meth" style="border-color:#0f8b8d;background:#e0f5f5"><div class="t" style="color:#0f8b8d">Méthode – tableau de variations complet</div>
+<ol class="steps">
+<li>Ligne <b>x</b> : j'écris les bornes du domaine (−∞, +∞, valeurs interdites) et les valeurs où f' = 0, <b>dans l'ordre croissant</b>.</li>
+<li>Je calcule f' et je la <b>factorise</b>.</li>
+<li>Je trouve où f' = 0 (équation chap. 3) et le <b>signe de chaque facteur</b>. Facteurs toujours positifs : eˣ, un carré, un dénominateur carré.</li>
+<li>Ligne <b>f'(x)</b> : signes (+ / −) intervalle par intervalle, avec les 0.</li>
+<li>Ligne <b>f(x)</b> : flèches ↗ si +, ↘ si −.</li>
+<li>Je complète avec les <b>valeurs f(x₀)</b> aux extrema et les <b>limites</b> aux bornes.</li>
+</ol>
+<p>Exemple : f(x) = x³ − 3x. f' = 3x² − 3 = 3(x − 1)(x + 1).</p>
+<table>
+<tr><th style="background:#0f8b8d">x</th><th class="c" style="background:#0f8b8d">−∞</th><th class="c" style="background:#0f8b8d">−1</th><th class="c" style="background:#0f8b8d">1</th><th class="c" style="background:#0f8b8d">+∞</th></tr>
+<tr><td>f'(x)</td><td class="c pos">+</td><td class="c">0</td><td class="c neg">−  0  </td><td class="c pos">+</td></tr>
+<tr><td>f(x)</td><td class="c">−∞ ↗</td><td class="c"><b>2</b> (max)</td><td class="c">↘ <b>−2</b> (min) ↗</td><td class="c">+∞</td></tr>
+</table></div>
+
+<h3 class="sec-der"><span class="tag t-der">4.8</span> Tangente</h3>
+<div class="box meth" style="border-color:#1a9e4b;background:#e6f8ed"><div class="t" style="color:#137a39">Méthode – équation de la tangente en x₀</div>
+<ol class="steps">
+<li>Je calcule <b>f(x₀)</b> (ordonnée du point).</li>
+<li>Je dérive, puis je calcule <b>f'(x₀)</b> (pente).</li>
+<li>J'écris <b>y = f'(x₀)(x − x₀) + f(x₀)</b> et je simplifie en y = mx + p.</li>
+</ol>
+<p>Exemple : h(x) = 2x² + x − 4 en x₀ = 2 : h(2) = 6 ; h'(x) = 4x + 1 ⇒ h'(2) = 9 ; y = 9(x − 2) + 6 = <b>9x − 12</b>.</p>
+<p>Tangente <b>horizontale</b> : f'(x₀) = 0. Tangente de pente m (ou parallèle à y = mx + p) : f'(x₀) = m. Trouver des paramètres : « point sur la courbe » ⇒ f(x₀) = y₀ ; « tangente de pente m » ⇒ f'(x₀) = m ; je résous le système.</p></div>
+
+<h3 class="sec-ln" id="m-ln"><span class="tag t-ln">4.9</span> ln et exp</h3>
+<svg viewBox="0 0 220 190" width="400" role="img" aria-label="exp et ln symétriques">
+<line x1="0" y1="130" x2="215" y2="130" stroke="#333"/><line x1="70" y1="5" x2="70" y2="185" stroke="#333"/>
+<line x1="22" y1="178" x2="180.4" y2="19.6" stroke="#999" stroke-dasharray="5 4" stroke-width="2"/>
+<polyline fill="none" stroke="#c026d3" stroke-width="3.5" points="12.4,127.8 34,124.6 46,121.2 58,115.4 70,106 82,90.4 94,64.8 106,22.4 108.4,11.1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="73.6,175.5 77.2,158.9 82,146.6 94,130 118,113.4 142,103.6 166,96.7 190,91.4"/>
+<circle cx="70" cy="106" r="4" fill="#c026d3"/><circle cx="94" cy="130" r="4" fill="#2563eb"/>
+<text x="112" y="22" fill="#c026d3" font-weight="bold">eˣ</text><text x="170" y="86" fill="#2563eb" font-weight="bold">ln x</text><text x="140" y="40" fill="#777">y = x</text>
+<text x="2" y="104" fill="#c026d3">(0 ; 1)</text><text x="96" y="146" fill="#2563eb">(1 ; 0)</text>
+</svg>
+<div class="grid2">
+<div class="box prop" style="border-color:#c026d3;background:#fbe8fd"><div class="t" style="color:#c026d3">ln <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>ln : ]0 ; +∞[ → ℝ ; ln' = 1/x ; strictement croissante.</li>
+<li><span class="f">ln(ab) = ln a + ln b</span></li>
+<li><span class="f">ln(a/b) = ln a − ln b</span> ; ln(1/b) = −ln b</li>
+<li><span class="f">ln(aⁿ) = n ln a</span> ; ln √a = ½ ln a</li>
+<li>ln 1 = 0 ; ln e = 1 ; ln x &gt; 0 ⇔ x &gt; 1</li>
+<li>ln x = ln y ⇔ x = y ; ln x &lt; ln y ⇔ x &lt; y (même sens)</li>
+<li>log x = ln x / ln 10 ; log 10 = 1</li>
+</ul></div>
+<div class="box prop" style="border-color:#c026d3;background:#fbe8fd"><div class="t" style="color:#c026d3">exp <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>exp : ℝ → ]0 ; +∞[ ; exp' = exp ; <b>eˣ &gt; 0</b> toujours ; e⁰ = 1.</li>
+<li><span class="f">e^(a+b) = eᵃ eᵇ</span> ; <span class="f">e^(a−b) = eᵃ/eᵇ</span> ; e^(−b) = 1/eᵇ ; <span class="f">(eᵃ)ⁿ = e^(na)</span></li>
+<li><span class="f">ln(eˣ) = x</span> (tout x) ; <span class="f">e^(ln x) = x</span> (x &gt; 0)</li>
+<li>eᵃ = eᵇ ⇔ a = b ; eᵃ &lt; eᵇ ⇔ a &lt; b</li>
+<li>10ˣ = e^(x ln 10) ; log(10ˣ) = x ; 10^(log x) = x</li>
+<li>La courbe de ln est la <b>symétrique de eˣ</b> par rapport à la droite <b>y = x</b>.</li>
+</ul></div>
+</div>
+<div class="box meth" style="border-color:#c026d3;background:#fbe8fd"><div class="t" style="color:#c026d3">Méthode – équations avec ln ou exp</div>
+<table>
+<tr><th style="background:#c026d3">Situation</th><th style="background:#c026d3">Je fais</th></tr>
+<tr><td><b>x dans l'exposant</b> : eˣ = k</td><td>k &gt; 0 : <b>x = ln k</b> ; k ≤ 0 : <b>aucune solution</b></td></tr>
+<tr><td><b>x dans un ln</b> : ln x = k</td><td><b>x = eᵏ</b> (avec la condition x &gt; 0)</td></tr>
+<tr><td>ln A = ln B</td><td>A = B, après avoir posé A &gt; 0 et B &gt; 0</td></tr>
+<tr><td>eᴬ = eᴮ</td><td>A = B</td></tr>
+<tr><td>Somme de ln : ln A + ln B</td><td>je regroupe : ln(AB), puis égalité</td></tr>
+<tr><td>e^(2x), eˣ mélangés</td><td>je pose <b>X = eˣ</b> (X &gt; 0), degré 2 en X, je garde X &gt; 0, puis x = ln X</td></tr>
+<tr><td>Inéquation</td><td>ln et exp sont croissantes : le sens <b>ne change pas</b></td></tr>
+</table>
+<p>Exemple 1 : e^(2x) − 3eˣ + 2 = 0. X = eˣ : X² − 3X + 2 = 0 ⇒ X = 1 ou 2 ⇒ x = ln 1 = 0 ou x = ln 2.</p>
+<p>Exemple 2 : ln x + ln(x−1) = ln 2. Conditions : x &gt; 0 et x − 1 &gt; 0 ⇒ x &gt; 1. ln(x(x−1)) = ln 2 ⇒ x² − x − 2 = 0 ⇒ x = 2 ou x = −1. x = −1 rejeté (x &gt; 1) ⇒ <b>x = 2</b>.</p></div>
+<div class="box meth" style="border-color:#c026d3;background:#fbe8fd"><div class="t" style="color:#c026d3">Résoudre g(x) = 0 avec g(x) = ln(x² − 1)</div>
+<p>g(x) = 0 ⇔ x² − 1 = e⁰ = 1 ⇔ x² = 2 ⇔ x = ±√2. Je vérifie que x² − 1 &gt; 0 (domaine) : 2 − 1 = 1 &gt; 0 ✓.</p></div>
+
+<h3 id="m-etude" style="border-color:#a21caf"><span class="tag" style="background:#a21caf">4.10</span> Étude complète d'une fonction (checklist)</h3>
+<div class="flow">
+<div class="nd" style="border-color:#2563eb">1 Domaine</div><div class="ar">→</div>
+<div class="nd" style="border-color:#7b3fe4">2 Parité / période</div><div class="ar">→</div>
+<div class="nd" style="border-color:#d62839">3 Limites + asymptotes</div><div class="ar">→</div>
+<div class="nd" style="border-color:#e0720b">4 Continuité / dérivabilité</div><div class="ar">→</div>
+<div class="nd" style="border-color:#1a9e4b">5 f' factorisée</div><div class="ar">→</div>
+<div class="nd" style="border-color:#0f8b8d">6 Signe f' + tableau</div><div class="ar">→</div>
+<div class="nd" style="border-color:#c026d3">7 Tangentes, f(x)=0</div><div class="ar">→</div>
+<div class="nd" style="border-color:#555">8 Courbe</div>
+</div>
+<div class="box meth"><div class="t">Méthode complète, dans l'ordre</div>
+<ol class="steps">
+<li><span class="tag t-dom">Domaine</span> : tableau des conditions (§4.1).</li>
+<li><span class="tag t-par">Parité</span> : f(−x) ; domaine d'étude ; symétrie à appliquer à la fin (§4.2).</li>
+<li><span class="tag t-lim">Limites</span> aux bornes du domaine d'étude ; asymptotes horizontales (limite finie en ±∞) et verticales (limite ±∞ en un point).</li>
+<li><span class="tag t-con">Continuité</span> / dérivabilité aux points « suspects » (valeur imposée, point interdit prolongé, |x|, √).</li>
+<li><span class="tag t-der">Dérivée</span> par la règle adaptée, puis <b>factorisée</b>.</li>
+<li><span class="tag t-var">Signe de f'</span>, tableau de variations avec valeurs et limites.</li>
+<li><span class="tag t-ln">Demandes finales</span> : tangente en x₀ (§4.8) ; résoudre f(x) = 0 ; nombre de solutions (TVI).</li>
+<li><b>Courbe</b> : j'ai d'abord les <b>asymptotes</b>, les <b>points remarquables</b> (extrema, f(0), f(x₀)), les <b>tangentes</b> (horizontale aux extrema), puis je trace dans le domaine d'étude et j'applique la symétrie / translation.</li>
+</ol></div>
+
+<h3 id="m-opt" style="border-color:#1a9e4b"><span class="tag t-der">4.11</span> Optimisation (volume / aire maximal(e))</h3>
+<svg viewBox="0 0 260 190" width="440" role="img" aria-label="Boîte découpée">
+<rect x="30" y="10" width="200" height="160" fill="#e6f8ed" stroke="#1a9e4b" stroke-width="3"/>
+<rect x="30" y="10" width="34" height="34" fill="#ffebea" stroke="#d62839" stroke-dasharray="4 3" stroke-width="2"/>
+<rect x="196" y="10" width="34" height="34" fill="#ffebea" stroke="#d62839" stroke-dasharray="4 3" stroke-width="2"/>
+<rect x="30" y="136" width="34" height="34" fill="#ffebea" stroke="#d62839" stroke-dasharray="4 3" stroke-width="2"/>
+<rect x="196" y="136" width="34" height="34" fill="#ffebea" stroke="#d62839" stroke-dasharray="4 3" stroke-width="2"/>
+<text x="42" y="31" fill="#d62839" font-weight="bold">x</text><text x="208" y="31" fill="#d62839" font-weight="bold">x</text><text x="42" y="157" fill="#d62839" font-weight="bold">x</text><text x="208" y="157" fill="#d62839" font-weight="bold">x</text>
+<text x="105" y="8" font-weight="bold">10 dm</text><text x="2" y="95" font-weight="bold">8 dm</text>
+<text x="70" y="95" fill="#137a39" font-weight="bold">longueur 10 − 2x</text><text x="80" y="115" fill="#137a39" font-weight="bold">largeur 8 − 2x</text>
+</svg>
+<div class="box meth"><div class="t">Méthode</div>
+<ol class="steps">
+<li>Je <b>choisis l'inconnue x</b> (celle de l'énoncé) et j'écris le <b>domaine</b> de x avec les contraintes (longueurs ≥ 0) : ici 8 − 2x ≥ 0 ⇒ x ∈ [0 ; 4].</li>
+<li>J'écris la grandeur à optimiser <b>en fonction de x seul</b> : V(x) = x(8 − 2x)(10 − 2x) = 4x³ − 36x² + 80x.</li>
+<li>Je dérive : V'(x) = 12x² − 72x + 80 = 4(3x² − 18x + 20).</li>
+<li>Je résous V'(x) = 0 : Δ = 324 − 240 = 84 ⇒ x = (18 ± √84)/6 = 3 ± √84/6 ⇒ x ≈ 1,47 ou 4,53. Je <b>garde seulement les x dans le domaine [0 ; 4]</b> : x ≈ 1,47.</li>
+<li>Signe de V' : V' &gt; 0 avant 1,47, &lt; 0 après ⇒ <b>maximum</b> en x ≈ 1,47.</li>
+<li>Je calcule la valeur : V(1,47) ≈ 52,5 dm³.</li>
+<li>Je <b>conclus avec une phrase et l'unité</b> : « le volume est maximal pour x ≈ 1,47 dm ».</li>
+</ol>
+<p>Géométrie (trigonométrie) : si l'énoncé donne des angles, j'exprime les côtés avec cos/sin/tan (triangle rectangle) en fonction de x avant de dériver.</p></div>
+
+<!-- ======================= CHAPITRE 5 ======================= -->
+<h2 class="chap c5" id="ch5">Chapitre 5 (bonus) – Composition, réciproques, arc-fonctions</h2>
+<div class="box prop"><div class="t">Composition <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>(f∘g)(x) = f(g(x)). Domaine : <b>x ∈ D_g et g(x) ∈ D_f</b>.</li>
+<li><span class="f">(g∘f)' = (g'∘f) · f'</span>.</li>
+<li><b>Bijection</b> : f continue et strictement monotone sur I ⇒ f est une bijection de I sur J = f(I) (tout y de J a un unique antécédent). Réciproque f⁻¹ : J → I.</li>
+<li>f⁻¹(f(x)) = x ; f(f⁻¹(y)) = y. Les courbes de f et f⁻¹ sont <b>symétriques par rapport à y = x</b>.</li>
+<li><b>Dérivée de la réciproque</b> : <span class="f">(f⁻¹)'(y₀) = 1 / f'(x₀) = 1 / f'(f⁻¹(y₀))</span> (si f'(x₀) ≠ 0).</li>
+</ul></div>
+<div class="box meth"><div class="t">Méthode – déterminer la réciproque</div>
+<ol class="steps">
+<li>Je calcule f' et je montre qu'elle garde un <b>signe constant</b> sur I (strictement monotone) ; f est continue.</li>
+<li>Je calcule <b>J = f(I)</b> avec les limites / valeurs aux bornes.</li>
+<li>Je pose y = f(x) et je <b>résous pour x</b>.</li>
+<li>J'échange les noms : f⁻¹(x) = (l'expression trouvée). Départ de f⁻¹ = J ; arrivée = I.</li>
+<li>Dérivée : directement, ou avec 1/f'(f⁻¹(x)). Je vérifie que les deux donnent la même chose.</li>
+</ol>
+<p>Exemple : f(x) = ln(2x+3). D = ]−3/2 ; +∞[ ; f' = 2/(2x+3) &gt; 0 ; f(D) = ℝ. y = ln(2x+3) ⇒ x = (eʸ − 3)/2 ⇒ <b>f⁻¹(x) = (eˣ − 3)/2</b> ; (f⁻¹)' = eˣ/2 ; contrôle : 1/f'(f⁻¹(x)) = (2f⁻¹(x)+3)/2 = eˣ/2 ✓.</p></div>
+<div class="grid3">
+<div class="box prop" style="border-color:#d62839;background:#ffebea"><div class="t" style="color:#d62839">arcsin</div>
+<p>y = arcsin x ⇔ x = sin y, <b>x ∈ [−1 ; 1]</b>, <b>y ∈ [−π/2 ; π/2]</b>. Impaire, croissante. arcsin' = 1/√(1−x²) sur ]−1 ; 1[. arcsin(1/2) = π/6 ; arcsin(−√2/2) = −π/4.</p></div>
+<div class="box prop" style="border-color:#1a9e4b;background:#e6f8ed"><div class="t" style="color:#137a39">arccos</div>
+<p>y = arccos x ⇔ x = cos y, <b>x ∈ [−1 ; 1]</b>, <b>y ∈ [0 ; π]</b>. Décroissante. arccos' = −1/√(1−x²) sur ]−1 ; 1[. arccos(1/2) = π/3 ; arccos(−√2/2) = 3π/4.</p></div>
+<div class="box prop" style="border-color:#2563eb;background:#e8f1ff"><div class="t" style="color:#2563eb">arctan</div>
+<p>y = arctan x ⇔ x = tan y, <b>x ∈ ℝ</b>, <b>y ∈ ]−π/2 ; π/2[</b>. Impaire, croissante. arctan' = 1/(1+x²). arctan(1/√3) = π/6 ; arctan(1) = π/4 (le poly écrit −π/4 : erreur).</p></div>
+</div>
+<div class="box prop"><div class="t">Propriétés <span class="b k">À SAVOIR PAR CŒUR</span></div>
+<ul>
+<li>sin(arcsin x) = x pour x ∈ [−1 ; 1] ; cos(arccos x) = x ; tan(arctan x) = x pour tout x.</li>
+<li><b>arcsin(sin x) = x seulement si x ∈ [−π/2 ; π/2]</b> ; arccos(cos x) = x seulement si x ∈ [0 ; π] ; arctan(tan x) = x seulement si x ∈ ]−π/2 ; π/2[.</li>
+<li><b>arcsin x + arccos x = π/2</b>. <b>arctan x + arctan(1/x) = π/2</b> si x &gt; 0 ; −π/2 si x &lt; 0.</li>
+<li>Dérivées composées : (arcsin u)' = u'/√(1−u²) ; (arccos u)' = −u'/√(1−u²) ; (arctan u)' = u'/(1+u²). Dérivable seulement si |u| &lt; 1 (arcsin, arccos).</li>
+</ul></div>
+<div class="box meth"><div class="t">Méthode – calculer arcsin(sin(…)) ou arccos(cos(…))</div>
+<ol class="steps">
+<li>Je regarde si l'angle est <b>dans l'intervalle de l'arc-fonction</b> (arcsin : [−π/2 ; π/2] ; arccos : [0 ; π]). Si oui, la réponse est l'angle.</li>
+<li>Sinon, j'utilise les angles associés pour <b>ramener l'angle dans l'intervalle</b> : sin(2π/3) = sin(π − 2π/3) = sin(π/3).</li>
+<li>arcsin(sin(2π/3)) = arcsin(sin(π/3)) = <b>π/3</b>.</li>
+</ol></div>
+<div class="box meth"><div class="t">Méthode – domaine et dérivée avec arc-fonctions</div>
+<ol class="steps">
+<li>Pour f(x) = arccos(2x + 1) : −1 ≤ 2x + 1 ≤ 1 ⇒ −1 ≤ x ≤ 0 ⇒ D_f = [−1 ; 0].</li>
+<li>Domaine de f' : l'intérieur, |2x+1| &lt; 1 ⇒ ]−1 ; 0[.</li>
+<li>f'(x) = −2/√(1 − (2x+1)²).</li>
+</ol></div>
+
+<!-- ======================= ERREURS DU POLY ======================= -->
+<h2 class="chap c6" id="pieges">Erreurs repérées dans le poly (à corriger dans ton cours)</h2>
+<table>
+<tr><th>Où</th><th>Le poly écrit</th><th>Il faut</th></tr>
+<tr><td>Déf. fonction impaire (4.1.3)</td><td>f(−x) = f(x)</td><td><b>f(−x) = −f(x)</b></td></tr>
+<tr><td>Domaine de √(x²−1) (4.1.5)</td><td>]−∞ ; 1] ∪ [1 ; +∞[</td><td><b>]−∞ ; −1] ∪ [1 ; +∞[</b></td></tr>
+<tr><td>Ex. 3.3.16 : x²+x+1</td><td>Δ = −3 &gt; 0</td><td><b>Δ = −3 &lt; 0</b> (irréductible)</td></tr>
+<tr><td>Ex. 3.4.3 : racine de 7x²−3x−1</td><td>x ≈ 0,22</td><td><b>x ≈ −0,22</b></td></tr>
+<tr><td>Corollaire 4.4.4</td><td>croissante ⇔ f' &gt; 0</td><td><b>croissante ⇔ f' ≥ 0</b> ; f' &gt; 0 ⇒ strictement croissante</td></tr>
+<tr><td>Ex. 5.2.15</td><td>arctan(1) = −π/4</td><td><b>π/4</b></td></tr>
+<tr><td>Formulaire 1 : tan 2a</td><td>2tan²a / (1 − tan²a)</td><td><b>2 tan a / (1 − tan²a)</b></td></tr>
+<tr><td>Formulaire DS : racines complexes</td><td>i√Δ</td><td><b>i√(−Δ)</b> (Δ &lt; 0)</td></tr>
+<tr><td>Dichotomie (4.3.4)</td><td>f(a)·f((aₙ+bₙ)/2)</td><td><b>f(aₙ)·f((aₙ+bₙ)/2)</b></td></tr>
+</table>
+
+<div class="box given"><div class="t">Check final avant le DS</div>
+<ul>
+<li>Je sais écrire de mémoire : tableau des valeurs remarquables, angles associés, formules d'addition et de duplication.</li>
+<li>Je sais faire sans notes : norme, produit scalaire, angle (arccos), produit vectoriel (gamma + vérification), projeté droite/plan.</li>
+<li>Je sais : Δ, signe d'un trinôme, division euclidienne, racine évidente, irréductible, bicarrée.</li>
+<li>Je sais : domaine, parité (f(−x)), limites avec l'outil adapté, continuité à gauche/droite, dérivées, tableau de variations, tangente.</li>
+<li>Calculatrice : mode <b>Radian</b> pour les angles en rad, <b>Degré</b> pour les degrés.</li>
+</ul></div>
+
+</div>
+</body>
+</html>
